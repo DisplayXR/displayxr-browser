@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1795957726,
- "generated": "2026-11-29T13:08:46Z",
- "expires": "2026-12-29T13:08:46Z",
+ "serial": 1795977623,
+ "generated": "2026-11-29T18:40:23Z",
+ "expires": "2026-12-29T18:40:23Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "2425e9fb3d1da6b41fb426ffa40aa3dbbc602aa4"
+  "versions_json_sha": "d8569f0a3d7a9e2b0aa92231f2852d991941ed0b"
  },
  "publishers": {
   "displayxr": {
@@ -67,11 +67,11 @@
    "registered_id": "leia-sr",
    "name": "Leia SR display processor",
    "publisher": "displayxr",
-   "version": "2.24.2",
+   "version": "2.25.0",
    "requires": [
     {
      "kind": "runtime",
-     "version": ">=2.66.8"
+     "version": ">=2.70.9"
     }
    ],
    "assets": {
@@ -1004,7 +1004,35 @@
      ],
      "info_url": "https://www.ultraleap.com/downloads/"
     }
-   ]
+   ],
+   "assets": {
+    "windows-x64": {
+     "version": "0.1.1",
+     "file": "DisplayXRUltraleapSetup-0.1.1.0.exe",
+     "size": 211224,
+     "sha256": "72798f0b596b1ac72ce12f6f9de4c588ccc18a01d6daf5dad8f6bf7626955fdf",
+     "urls": [
+      "https://github.com/DisplayXR/displayxr-ultraleap/releases/download/v0.1.1/DisplayXRUltraleapSetup-0.1.1.0.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-ultraleap/releases/assets/808441821"
+     ],
+     "signature": {
+      "kind": "authenticode",
+      "signer": "Leia, Inc."
+     },
+     "installer": {
+      "kind": "exe",
+      "args": [
+       "/S"
+      ],
+      "scope": "machine",
+      "elevation": "required"
+     },
+     "installed": {
+      "kind": "registry_sz",
+      "path": "HKLM\\Software\\DisplayXR\\Plugins\\Ultraleap\\Version"
+     }
+    }
+   }
   },
   {
    "id": "displayxr-shell",
