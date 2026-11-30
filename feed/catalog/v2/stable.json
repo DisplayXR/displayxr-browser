@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1796024861,
- "generated": "2026-11-30T07:47:41Z",
- "expires": "2026-12-30T07:47:41Z",
+ "serial": 1796061207,
+ "generated": "2026-11-30T17:53:27Z",
+ "expires": "2026-12-30T17:53:27Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "acf506aa851c083fc02d986b30acf258c259d544"
+  "versions_json_sha": "a81414a366c858ab5b067bf4dfec1effff59334f"
  },
  "publishers": {
   "displayxr": {
@@ -832,7 +832,7 @@
    "class": "app",
    "name": "DisplayXR Browser",
    "publisher": "displayxr",
-   "version": "1.11.0",
+   "version": "1.11.1",
    "requires": [
     {
      "kind": "runtime",
@@ -841,13 +841,13 @@
    ],
    "assets": {
     "windows-x64": {
-     "version": "1.11.0",
-     "file": "DisplayXR-Browser-Setup-1.11.0.exe",
-     "size": 222202368,
-     "sha256": "af601caaf26823b3ce80b41866ac417f0111514f06d0eae97a35d49b62e82b4c",
+     "version": "1.11.1",
+     "file": "DisplayXR-Browser-Setup-1.11.1.exe",
+     "size": 222003240,
+     "sha256": "0dd4c578459427981fad37e0165042ed7065b442efe03927ef81109d1508a30c",
      "urls": [
-      "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.11.0/DisplayXR-Browser-Setup-1.11.0.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-browser/releases/assets/811138540"
+      "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.11.1/DisplayXR-Browser-Setup-1.11.1.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-browser/releases/assets/813783337"
      ],
      "signature": {
       "kind": "authenticode",
@@ -886,6 +886,34 @@
    "summary": "2D-to-3D conversion with open models. Needs no vendor software.",
    "publisher": "displayxr",
    "version": "0.2.5",
+   "assets": {
+    "windows-x64": {
+     "version": "0.2.5",
+     "file": "DisplayXROpenConversionSetup-0.2.5.exe",
+     "size": 50951472,
+     "sha256": "e6d6c94bac3715378aa3b7ea6c34cda6f1833196c5fdc59ed5c712d6b6f4b6f7",
+     "urls": [
+      "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/v0.2.5/DisplayXROpenConversionSetup-0.2.5.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-conversion-open/releases/assets/811684293"
+     ],
+     "signature": {
+      "kind": "authenticode",
+      "signer": "Leia, Inc."
+     },
+     "installer": {
+      "kind": "exe",
+      "args": [
+       "/S"
+      ],
+      "scope": "machine",
+      "elevation": "required"
+     },
+     "installed": {
+      "kind": "registry_sz",
+      "path": "HKLM\\Software\\DisplayXR\\Plugins\\OpenConversion\\Version"
+     }
+    }
+   },
    "recommended": true
   },
   {
