@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1796115059,
- "generated": "2026-12-01T08:50:59Z",
- "expires": "2026-12-31T08:50:59Z",
+ "serial": 1796115667,
+ "generated": "2026-12-01T09:01:07Z",
+ "expires": "2026-12-31T09:01:07Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "b2272685b72546274541ad34531c7cda87f8a8cf"
+  "versions_json_sha": "32fb750fcba1dba9e69459d799aa911aa0d5874f"
  },
  "publishers": {
   "displayxr": {
@@ -885,35 +885,7 @@
    "name": "DXR Open Conversion",
    "summary": "2D-to-3D conversion with open models. Needs no vendor software.",
    "publisher": "displayxr",
-   "version": "0.2.5",
-   "assets": {
-    "windows-x64": {
-     "version": "0.2.5",
-     "file": "DisplayXROpenConversionSetup-0.2.5.exe",
-     "size": 50951472,
-     "sha256": "e6d6c94bac3715378aa3b7ea6c34cda6f1833196c5fdc59ed5c712d6b6f4b6f7",
-     "urls": [
-      "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/v0.2.5/DisplayXROpenConversionSetup-0.2.5.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-conversion-open/releases/assets/811684293"
-     ],
-     "signature": {
-      "kind": "authenticode",
-      "signer": "Leia, Inc."
-     },
-     "installer": {
-      "kind": "exe",
-      "args": [
-       "/S"
-      ],
-      "scope": "machine",
-      "elevation": "required"
-     },
-     "installed": {
-      "kind": "registry_sz",
-      "path": "HKLM\\Software\\DisplayXR\\Plugins\\OpenConversion\\Version"
-     }
-    }
-   },
+   "version": "0.3.0",
    "recommended": true
   },
   {
@@ -1004,7 +976,35 @@
      ],
      "info_url": "https://www.ultraleap.com/downloads/"
     }
-   ]
+   ],
+   "assets": {
+    "windows-x64": {
+     "version": "0.2.0",
+     "file": "DisplayXRUltraleapSetup-0.2.0.0.exe",
+     "size": 513464,
+     "sha256": "b0324a37fe3314610ad7a4c51816caa20da718e231ced1933ef11b8b8c2a7a99",
+     "urls": [
+      "https://github.com/DisplayXR/displayxr-ultraleap/releases/download/v0.2.0/DisplayXRUltraleapSetup-0.2.0.0.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-ultraleap/releases/assets/816564656"
+     ],
+     "signature": {
+      "kind": "authenticode",
+      "signer": "Leia, Inc."
+     },
+     "installer": {
+      "kind": "exe",
+      "args": [
+       "/S"
+      ],
+      "scope": "machine",
+      "elevation": "required"
+     },
+     "installed": {
+      "kind": "registry_sz",
+      "path": "HKLM\\Software\\DisplayXR\\Plugins\\Ultraleap\\Version"
+     }
+    }
+   }
   },
   {
    "id": "displayxr-shell",
