@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1796113961,
- "generated": "2026-12-01T08:32:41Z",
- "expires": "2026-12-31T08:32:41Z",
+ "serial": 1796114780,
+ "generated": "2026-12-01T08:46:20Z",
+ "expires": "2026-12-31T08:46:20Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "d5929c30d953c6e1562ede1002d43ee52fbaa65f"
+  "versions_json_sha": "242995d6d56ecca44bc0a345c963d937956f3580"
  },
  "publishers": {
   "displayxr": {
@@ -76,13 +76,13 @@
    ],
    "assets": {
     "windows-x64": {
-     "version": "2.25.0",
-     "file": "DisplayXRLeiaSRSetup-2.25.0.exe",
-     "size": 875568,
-     "sha256": "71d04322c36a430e63247eee2dad9403f15c5ea64cb6237c574a70b914160501",
+     "version": "2.26.0",
+     "file": "DisplayXRLeiaSRSetup-2.26.0.exe",
+     "size": 1005264,
+     "sha256": "34589885ff78b3eca757d17c23e4ec351e3b68e4f486189557956096e201c2ad",
      "urls": [
-      "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.25.0/DisplayXRLeiaSRSetup-2.25.0.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-leia-plugin/releases/assets/809467925"
+      "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.26.0/DisplayXRLeiaSRSetup-2.26.0.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-leia-plugin/releases/assets/816511549"
      ],
      "signature": {
       "kind": "authenticode",
@@ -926,7 +926,7 @@
    "name": "DXR Leia Conversion",
    "summary": "2D-to-3D conversion from the display maker.",
    "publisher": "displayxr",
-   "version": "0.1.1",
+   "version": "0.2.0",
    "requires": [
     {
      "kind": "runtime",
@@ -946,35 +946,7 @@
       }
      ]
     }
-   ],
-   "assets": {
-    "windows-x64": {
-     "version": "0.1.1",
-     "file": "DisplayXRLeiaConversionSetup-0.1.1.exe",
-     "size": 539592,
-     "sha256": "7b9dfdb14f6193ffe00a96f6c4b86bb8021108ce7f5fa4b026e244ee3a3b1c74",
-     "urls": [
-      "https://github.com/DisplayXR/displayxr-leia-conversion/releases/download/v0.1.1/DisplayXRLeiaConversionSetup-0.1.1.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-leia-conversion/releases/assets/785498609"
-     ],
-     "signature": {
-      "kind": "authenticode",
-      "signer": "Leia, Inc."
-     },
-     "installer": {
-      "kind": "exe",
-      "args": [
-       "/S"
-      ],
-      "scope": "machine",
-      "elevation": "required"
-     },
-     "installed": {
-      "kind": "registry_sz",
-      "path": "HKLM\\Software\\DisplayXR\\Plugins\\LeiaConversion\\Version"
-     }
-    }
-   }
+   ]
   },
   {
    "id": "ultraleap",
