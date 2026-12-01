@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1796119723,
- "generated": "2026-12-01T10:08:43Z",
- "expires": "2026-12-31T10:08:43Z",
+ "serial": 1796120430,
+ "generated": "2026-12-01T10:20:30Z",
+ "expires": "2026-12-31T10:20:30Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "ef2a408773bc10baeb594e683ba7befedcbb0f41"
+  "versions_json_sha": "a341cd522954115ff237a36a39072750ad3885b3"
  },
  "publishers": {
   "displayxr": {
@@ -1206,27 +1206,16 @@
      "kind": "runtime",
      "version": ">=1.3.0"
     }
-   ]
-  },
-  {
-   "id": "media-player",
-   "aliases": [
-    "mediaplayer_demo"
    ],
-   "class": "app",
-   "name": "DXR Media Player",
-   "summary": "Demo app: plays stereo photos and videos.",
-   "publisher": "displayxr",
-   "version": "1.24.0",
    "assets": {
     "windows-x64": {
-     "version": "1.24.0",
-     "file": "DisplayXRMediaPlayerSetup-1.24.0.exe",
-     "size": 9511288,
-     "sha256": "c258fba3973aaceb97b2315eeb33d19368a59be294851953446e1bda4fe3f223",
+     "version": "0.40.0",
+     "file": "DisplayXRModelViewerSetup-0.40.0.exe",
+     "size": 10760088,
+     "sha256": "92deaebc1a21c8b959ddfba536fa2041661e87d1d5fb927e5f0cca4cca9d6223",
      "urls": [
-      "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/download/v1.24.0/DisplayXRMediaPlayerSetup-1.24.0.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-demo-mediaplayer/releases/assets/794891993"
+      "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.40.0/DisplayXRModelViewerSetup-0.40.0.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-demo-modelviewer/releases/assets/816846329"
      ],
      "signature": {
       "kind": "authenticode",
@@ -1242,17 +1231,28 @@
      },
      "installed": {
       "kind": "registry_sz",
-      "path": "HKLM\\Software\\DisplayXR\\Demos\\MediaPlayer\\Version"
+      "path": "HKLM\\Software\\DisplayXR\\Demos\\ModelViewer\\Version"
      },
      "uninstall": {
       "kind": "registry_command",
-      "path": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\DisplayXRMediaPlayer\\UninstallString",
+      "path": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\DisplayXRModelViewer\\UninstallString",
       "args": [
        "/S"
       ]
      }
     }
    }
+  },
+  {
+   "id": "media-player",
+   "aliases": [
+    "mediaplayer_demo"
+   ],
+   "class": "app",
+   "name": "DXR Media Player",
+   "summary": "Demo app: plays stereo photos and videos.",
+   "publisher": "displayxr",
+   "version": "1.25.0"
   },
   {
    "id": "avatar",
