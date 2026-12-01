@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1796121589,
- "generated": "2026-12-01T10:39:49Z",
- "expires": "2026-12-31T10:39:49Z",
+ "serial": 1796122353,
+ "generated": "2026-12-01T10:52:33Z",
+ "expires": "2026-12-31T10:52:33Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "a0e02155195f7e40485d2f8636a7ce25fcd6f1ac"
+  "versions_json_sha": "13d90a139a206f54ec78cb0edf43366b893d0c62"
  },
  "publishers": {
   "displayxr": {
@@ -1304,33 +1304,16 @@
      "kind": "runtime",
      "version": ">=1.9.1"
     }
-   ]
-  },
-  {
-   "id": "earthview",
-   "aliases": [
-    "earthview_demo"
-   ],
-   "class": "app",
-   "name": "DXR EarthView",
-   "summary": "Demo app: streams 3D city views. Needs a Google Map Tiles API key.",
-   "publisher": "displayxr",
-   "version": "0.11.5",
-   "requires": [
-    {
-     "kind": "runtime",
-     "version": ">=1.3.0"
-    }
    ],
    "assets": {
     "windows-x64": {
-     "version": "0.11.5",
-     "file": "DisplayXREarthViewSetup-0.11.5.exe",
-     "size": 5933672,
-     "sha256": "fff0696cd1058b662cae24d7e0c2804ba5f085c7ac275c088af79fd2c11712e9",
+     "version": "0.15.0",
+     "file": "DisplayXRAvatarSetup-0.15.0.exe",
+     "size": 8856448,
+     "sha256": "2626ae2fb3738ad5276befd4c24c9b44fa5381721d4f5a70d4258ce8db8eece5",
      "urls": [
-      "https://github.com/DisplayXR/displayxr-demo-earthview/releases/download/v0.11.5/DisplayXREarthViewSetup-0.11.5.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-demo-earthview/releases/assets/805644888"
+      "https://github.com/DisplayXR/displayxr-demo-avatar/releases/download/v0.15.0/DisplayXRAvatarSetup-0.15.0.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-demo-avatar/releases/assets/816962963"
      ],
      "signature": {
       "kind": "authenticode",
@@ -1346,17 +1329,34 @@
      },
      "installed": {
       "kind": "registry_sz",
-      "path": "HKLM\\Software\\DisplayXR\\Demos\\EarthView\\Version"
+      "path": "HKLM\\Software\\DisplayXR\\Demos\\Avatar\\Version"
      },
      "uninstall": {
       "kind": "registry_command",
-      "path": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\DisplayXREarthView\\UninstallString",
+      "path": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\DisplayXRAvatar\\UninstallString",
       "args": [
        "/S"
       ]
      }
     }
    }
+  },
+  {
+   "id": "earthview",
+   "aliases": [
+    "earthview_demo"
+   ],
+   "class": "app",
+   "name": "DXR EarthView",
+   "summary": "Demo app: streams 3D city views. Needs a Google Map Tiles API key.",
+   "publisher": "displayxr",
+   "version": "0.12.0",
+   "requires": [
+    {
+     "kind": "runtime",
+     "version": ">=1.3.0"
+    }
+   ]
   }
  ]
 }
