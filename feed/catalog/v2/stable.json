@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1796114925,
- "generated": "2026-12-01T08:48:45Z",
- "expires": "2026-12-31T08:48:45Z",
+ "serial": 1796115059,
+ "generated": "2026-12-01T08:50:59Z",
+ "expires": "2026-12-31T08:50:59Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "242995d6d56ecca44bc0a345c963d937956f3580"
+  "versions_json_sha": "b2272685b72546274541ad34531c7cda87f8a8cf"
  },
  "publishers": {
   "displayxr": {
@@ -983,7 +983,7 @@
    "name": "DXR Ultraleap Hands",
    "summary": "Hand tracking from an Ultraleap camera, as controllers and hand joints.",
    "publisher": "displayxr",
-   "version": "0.1.1",
+   "version": "0.2.0",
    "runtime": {
     "min": "2.70.12",
     "max": "2.70.12"
@@ -1004,35 +1004,7 @@
      ],
      "info_url": "https://www.ultraleap.com/downloads/"
     }
-   ],
-   "assets": {
-    "windows-x64": {
-     "version": "0.1.1",
-     "file": "DisplayXRUltraleapSetup-0.1.1.0.exe",
-     "size": 211224,
-     "sha256": "72798f0b596b1ac72ce12f6f9de4c588ccc18a01d6daf5dad8f6bf7626955fdf",
-     "urls": [
-      "https://github.com/DisplayXR/displayxr-ultraleap/releases/download/v0.1.1/DisplayXRUltraleapSetup-0.1.1.0.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-ultraleap/releases/assets/808441821"
-     ],
-     "signature": {
-      "kind": "authenticode",
-      "signer": "Leia, Inc."
-     },
-     "installer": {
-      "kind": "exe",
-      "args": [
-       "/S"
-      ],
-      "scope": "machine",
-      "elevation": "required"
-     },
-     "installed": {
-      "kind": "registry_sz",
-      "path": "HKLM\\Software\\DisplayXR\\Plugins\\Ultraleap\\Version"
-     }
-    }
-   }
+   ]
   },
   {
    "id": "displayxr-shell",
