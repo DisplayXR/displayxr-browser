@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1796120430,
- "generated": "2026-12-01T10:20:30Z",
- "expires": "2026-12-31T10:20:30Z",
+ "serial": 1796121589,
+ "generated": "2026-12-01T10:39:49Z",
+ "expires": "2026-12-31T10:39:49Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "a341cd522954115ff237a36a39072750ad3885b3"
+  "versions_json_sha": "a0e02155195f7e40485d2f8636a7ce25fcd6f1ac"
  },
  "publishers": {
   "displayxr": {
@@ -1252,33 +1252,16 @@
    "name": "DXR Media Player",
    "summary": "Demo app: plays stereo photos and videos.",
    "publisher": "displayxr",
-   "version": "1.25.0"
-  },
-  {
-   "id": "avatar",
-   "aliases": [
-    "avatar_demo"
-   ],
-   "class": "app",
-   "name": "DXR Avatar",
-   "summary": "Demo app: a see-through 3D avatar over the live screen.",
-   "publisher": "displayxr",
-   "version": "0.14.7",
-   "requires": [
-    {
-     "kind": "runtime",
-     "version": ">=1.9.1"
-    }
-   ],
+   "version": "1.25.0",
    "assets": {
     "windows-x64": {
-     "version": "0.14.7",
-     "file": "DisplayXRAvatarSetup-0.14.7.exe",
-     "size": 8133016,
-     "sha256": "832e6d00726c4ebca9e6b623cc8f0bc43485426a14ddfa1e9658957cae9c9095",
+     "version": "1.25.0",
+     "file": "DisplayXRMediaPlayerSetup-1.25.0.exe",
+     "size": 8579832,
+     "sha256": "69ec53ee951569643e00cedc3adf9f3be8c4009071a072401b4c27f358092bbd",
      "urls": [
-      "https://github.com/DisplayXR/displayxr-demo-avatar/releases/download/v0.14.7/DisplayXRAvatarSetup-0.14.7.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-demo-avatar/releases/assets/805673038"
+      "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/download/v1.25.0/DisplayXRMediaPlayerSetup-1.25.0.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-demo-mediaplayer/releases/assets/816883460"
      ],
      "signature": {
       "kind": "authenticode",
@@ -1294,17 +1277,34 @@
      },
      "installed": {
       "kind": "registry_sz",
-      "path": "HKLM\\Software\\DisplayXR\\Demos\\Avatar\\Version"
+      "path": "HKLM\\Software\\DisplayXR\\Demos\\MediaPlayer\\Version"
      },
      "uninstall": {
       "kind": "registry_command",
-      "path": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\DisplayXRAvatar\\UninstallString",
+      "path": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\DisplayXRMediaPlayer\\UninstallString",
       "args": [
        "/S"
       ]
      }
     }
    }
+  },
+  {
+   "id": "avatar",
+   "aliases": [
+    "avatar_demo"
+   ],
+   "class": "app",
+   "name": "DXR Avatar",
+   "summary": "Demo app: a see-through 3D avatar over the live screen.",
+   "publisher": "displayxr",
+   "version": "0.15.0",
+   "requires": [
+    {
+     "kind": "runtime",
+     "version": ">=1.9.1"
+    }
+   ]
   },
   {
    "id": "earthview",
