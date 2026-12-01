@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1796117726,
- "generated": "2026-12-01T09:35:26Z",
- "expires": "2026-12-31T09:35:26Z",
+ "serial": 1796118107,
+ "generated": "2026-12-01T09:41:47Z",
+ "expires": "2026-12-31T09:41:47Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "277f7ac7c8f737bf24bfb38a17e5f9a844a1d138"
+  "versions_json_sha": "ac2d1fea73cae649daf5cc482d3e00bd959c84f0"
  },
  "publishers": {
   "displayxr": {
@@ -1044,48 +1044,13 @@
    "name": "DXR Shell",
    "summary": "Spatial desktop: several 3D apps side by side in one workspace, opened with a keyboard shortcut.",
    "publisher": "displayxr",
-   "version": "2.4.2",
+   "version": "2.5.0",
    "requires": [
     {
      "kind": "runtime",
      "version": ">=2.36.0"
     }
-   ],
-   "assets": {
-    "windows-x64": {
-     "version": "2.4.2",
-     "file": "DisplayXRShellSetup-2.4.2.exe",
-     "size": 19014360,
-     "sha256": "476788b54aed85ca1dd58e67d0ed65bdf020c3be2b060bafce30f65e4dcd69ee",
-     "urls": [
-      "https://github.com/DisplayXR/displayxr-shell-releases/releases/download/v2.4.2/DisplayXRShellSetup-2.4.2.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-shell-releases/releases/assets/645960229"
-     ],
-     "signature": {
-      "kind": "authenticode",
-      "signer": "Leia, Inc."
-     },
-     "installer": {
-      "kind": "exe",
-      "args": [
-       "/S"
-      ],
-      "scope": "machine",
-      "elevation": "required"
-     },
-     "installed": {
-      "kind": "registry_sz",
-      "path": "HKLM\\Software\\DisplayXR\\WorkspaceControllers\\shell\\Version"
-     },
-     "uninstall": {
-      "kind": "registry_command",
-      "path": "HKLM\\Software\\DisplayXR\\WorkspaceControllers\\shell\\UninstallString",
-      "args": [
-       "/S"
-      ]
-     }
-    }
-   }
+   ]
   },
   {
    "id": "open-conversion-model-builder",
