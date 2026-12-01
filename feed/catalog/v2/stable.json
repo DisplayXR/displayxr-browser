@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1796118107,
- "generated": "2026-12-01T09:41:47Z",
- "expires": "2026-12-31T09:41:47Z",
+ "serial": 1796118551,
+ "generated": "2026-12-01T09:49:11Z",
+ "expires": "2026-12-31T09:49:11Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "ac2d1fea73cae649daf5cc482d3e00bd959c84f0"
+  "versions_json_sha": "edd116f51ff1727b781a047ee40d93e0f73b1f5a"
  },
  "publishers": {
   "displayxr": {
@@ -1050,7 +1050,42 @@
      "kind": "runtime",
      "version": ">=2.36.0"
     }
-   ]
+   ],
+   "assets": {
+    "windows-x64": {
+     "version": "2.5.0",
+     "file": "DisplayXRShellSetup-2.5.0.exe",
+     "size": 19666552,
+     "sha256": "bcbfbffb435557e4f7db7227288e61a36a87e27583c47820e3a3e68035b8212a",
+     "urls": [
+      "https://github.com/DisplayXR/displayxr-shell-releases/releases/download/v2.5.0/DisplayXRShellSetup-2.5.0.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-shell-releases/releases/assets/816741489"
+     ],
+     "signature": {
+      "kind": "authenticode",
+      "signer": "Leia, Inc."
+     },
+     "installer": {
+      "kind": "exe",
+      "args": [
+       "/S"
+      ],
+      "scope": "machine",
+      "elevation": "required"
+     },
+     "installed": {
+      "kind": "registry_sz",
+      "path": "HKLM\\Software\\DisplayXR\\WorkspaceControllers\\shell\\Version"
+     },
+     "uninstall": {
+      "kind": "registry_command",
+      "path": "HKLM\\Software\\DisplayXR\\WorkspaceControllers\\shell\\UninstallString",
+      "args": [
+       "/S"
+      ]
+     }
+    }
+   }
   },
   {
    "id": "open-conversion-model-builder",
@@ -1113,48 +1148,13 @@
    "name": "DXR Splat Viewer",
    "summary": "Demo app: views 3D Gaussian splat scenes.",
    "publisher": "displayxr",
-   "version": "1.29.12",
+   "version": "1.30.0",
    "requires": [
     {
      "kind": "runtime",
      "version": ">=1.3.0"
     }
-   ],
-   "assets": {
-    "windows-x64": {
-     "version": "1.29.12",
-     "file": "DisplayXRGaussianSplatSetup-1.29.12.exe",
-     "size": 6466000,
-     "sha256": "f1dc618e2ed3f166ad8b91253ef1aed4cf347f7d25818645bebdf3707cede123",
-     "urls": [
-      "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.29.12/DisplayXRGaussianSplatSetup-1.29.12.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-demo-gaussiansplat/releases/assets/805632488"
-     ],
-     "signature": {
-      "kind": "authenticode",
-      "signer": "Leia, Inc."
-     },
-     "installer": {
-      "kind": "exe",
-      "args": [
-       "/S"
-      ],
-      "scope": "machine",
-      "elevation": "required"
-     },
-     "installed": {
-      "kind": "registry_sz",
-      "path": "HKLM\\Software\\DisplayXR\\Demos\\GaussianSplat\\Version"
-     },
-     "uninstall": {
-      "kind": "registry_command",
-      "path": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\DisplayXRGaussianSplat\\UninstallString",
-      "args": [
-       "/S"
-      ]
-     }
-    }
-   }
+   ]
   },
   {
    "id": "model-viewer",
