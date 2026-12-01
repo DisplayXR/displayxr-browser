@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1796111024,
- "generated": "2026-12-01T07:43:44Z",
- "expires": "2026-12-31T07:43:44Z",
+ "serial": 1796112448,
+ "generated": "2026-12-01T08:07:28Z",
+ "expires": "2026-12-31T08:07:28Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "1a44fe254c2b4b7fe4881c640bd2eacdaa708885"
+  "versions_json_sha": "1cd9bde549768be8174bd3d884bcf0c7a7e53a25"
  },
  "publishers": {
   "displayxr": {
@@ -1138,6 +1138,260 @@
     "spdx": "BSL-1.0"
    },
    "research": true
+  },
+  {
+   "id": "splat-viewer",
+   "aliases": [
+    "gauss_demo"
+   ],
+   "class": "app",
+   "name": "DXR Splat Viewer",
+   "summary": "Demo app: views 3D Gaussian splat scenes.",
+   "publisher": "displayxr",
+   "version": "1.29.12",
+   "requires": [
+    {
+     "kind": "runtime",
+     "version": ">=1.3.0"
+    }
+   ],
+   "assets": {
+    "windows-x64": {
+     "version": "1.29.12",
+     "file": "DisplayXRGaussianSplatSetup-1.29.12.exe",
+     "size": 6466000,
+     "sha256": "f1dc618e2ed3f166ad8b91253ef1aed4cf347f7d25818645bebdf3707cede123",
+     "urls": [
+      "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.29.12/DisplayXRGaussianSplatSetup-1.29.12.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-demo-gaussiansplat/releases/assets/805632488"
+     ],
+     "signature": {
+      "kind": "authenticode",
+      "signer": "Leia, Inc."
+     },
+     "installer": {
+      "kind": "exe",
+      "args": [
+       "/S"
+      ],
+      "scope": "machine",
+      "elevation": "required"
+     },
+     "installed": {
+      "kind": "registry_sz",
+      "path": "HKLM\\Software\\DisplayXR\\Demos\\GaussianSplat\\Version"
+     },
+     "uninstall": {
+      "kind": "registry_command",
+      "path": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\DisplayXRGaussianSplat\\UninstallString",
+      "args": [
+       "/S"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "model-viewer",
+   "aliases": [
+    "modelviewer_demo"
+   ],
+   "class": "app",
+   "name": "DXR Model Viewer",
+   "summary": "Demo app: views glTF 3D models.",
+   "publisher": "displayxr",
+   "version": "0.39.2",
+   "requires": [
+    {
+     "kind": "runtime",
+     "version": ">=1.3.0"
+    }
+   ],
+   "assets": {
+    "windows-x64": {
+     "version": "0.39.2",
+     "file": "DisplayXRModelViewerSetup-0.39.2.exe",
+     "size": 10946488,
+     "sha256": "d1a90342c62e4664483a2d226635133c41892a23586fceba5981b309d2ceb788",
+     "urls": [
+      "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.39.2/DisplayXRModelViewerSetup-0.39.2.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-demo-modelviewer/releases/assets/805660198"
+     ],
+     "signature": {
+      "kind": "authenticode",
+      "signer": "Leia, Inc."
+     },
+     "installer": {
+      "kind": "exe",
+      "args": [
+       "/S"
+      ],
+      "scope": "machine",
+      "elevation": "required"
+     },
+     "installed": {
+      "kind": "registry_sz",
+      "path": "HKLM\\Software\\DisplayXR\\Demos\\ModelViewer\\Version"
+     },
+     "uninstall": {
+      "kind": "registry_command",
+      "path": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\DisplayXRModelViewer\\UninstallString",
+      "args": [
+       "/S"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "media-player",
+   "aliases": [
+    "mediaplayer_demo"
+   ],
+   "class": "app",
+   "name": "DXR Media Player",
+   "summary": "Demo app: plays stereo photos and videos.",
+   "publisher": "displayxr",
+   "version": "1.24.0",
+   "assets": {
+    "windows-x64": {
+     "version": "1.24.0",
+     "file": "DisplayXRMediaPlayerSetup-1.24.0.exe",
+     "size": 9511288,
+     "sha256": "c258fba3973aaceb97b2315eeb33d19368a59be294851953446e1bda4fe3f223",
+     "urls": [
+      "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/download/v1.24.0/DisplayXRMediaPlayerSetup-1.24.0.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-demo-mediaplayer/releases/assets/794891993"
+     ],
+     "signature": {
+      "kind": "authenticode",
+      "signer": "Leia, Inc."
+     },
+     "installer": {
+      "kind": "exe",
+      "args": [
+       "/S"
+      ],
+      "scope": "machine",
+      "elevation": "required"
+     },
+     "installed": {
+      "kind": "registry_sz",
+      "path": "HKLM\\Software\\DisplayXR\\Demos\\MediaPlayer\\Version"
+     },
+     "uninstall": {
+      "kind": "registry_command",
+      "path": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\DisplayXRMediaPlayer\\UninstallString",
+      "args": [
+       "/S"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "avatar",
+   "aliases": [
+    "avatar_demo"
+   ],
+   "class": "app",
+   "name": "DXR Avatar",
+   "summary": "Demo app: a see-through 3D avatar over the live screen.",
+   "publisher": "displayxr",
+   "version": "0.14.7",
+   "requires": [
+    {
+     "kind": "runtime",
+     "version": ">=1.9.1"
+    }
+   ],
+   "assets": {
+    "windows-x64": {
+     "version": "0.14.7",
+     "file": "DisplayXRAvatarSetup-0.14.7.exe",
+     "size": 8133016,
+     "sha256": "832e6d00726c4ebca9e6b623cc8f0bc43485426a14ddfa1e9658957cae9c9095",
+     "urls": [
+      "https://github.com/DisplayXR/displayxr-demo-avatar/releases/download/v0.14.7/DisplayXRAvatarSetup-0.14.7.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-demo-avatar/releases/assets/805673038"
+     ],
+     "signature": {
+      "kind": "authenticode",
+      "signer": "Leia, Inc."
+     },
+     "installer": {
+      "kind": "exe",
+      "args": [
+       "/S"
+      ],
+      "scope": "machine",
+      "elevation": "required"
+     },
+     "installed": {
+      "kind": "registry_sz",
+      "path": "HKLM\\Software\\DisplayXR\\Demos\\Avatar\\Version"
+     },
+     "uninstall": {
+      "kind": "registry_command",
+      "path": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\DisplayXRAvatar\\UninstallString",
+      "args": [
+       "/S"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "earthview",
+   "aliases": [
+    "earthview_demo"
+   ],
+   "class": "app",
+   "name": "DXR EarthView",
+   "summary": "Demo app: streams 3D city views. Needs a Google Map Tiles API key.",
+   "publisher": "displayxr",
+   "version": "0.11.5",
+   "requires": [
+    {
+     "kind": "runtime",
+     "version": ">=1.3.0"
+    }
+   ],
+   "assets": {
+    "windows-x64": {
+     "version": "0.11.5",
+     "file": "DisplayXREarthViewSetup-0.11.5.exe",
+     "size": 5933672,
+     "sha256": "fff0696cd1058b662cae24d7e0c2804ba5f085c7ac275c088af79fd2c11712e9",
+     "urls": [
+      "https://github.com/DisplayXR/displayxr-demo-earthview/releases/download/v0.11.5/DisplayXREarthViewSetup-0.11.5.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-demo-earthview/releases/assets/805644888"
+     ],
+     "signature": {
+      "kind": "authenticode",
+      "signer": "Leia, Inc."
+     },
+     "installer": {
+      "kind": "exe",
+      "args": [
+       "/S"
+      ],
+      "scope": "machine",
+      "elevation": "required"
+     },
+     "installed": {
+      "kind": "registry_sz",
+      "path": "HKLM\\Software\\DisplayXR\\Demos\\EarthView\\Version"
+     },
+     "uninstall": {
+      "kind": "registry_command",
+      "path": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\DisplayXREarthView\\UninstallString",
+      "args": [
+       "/S"
+      ]
+     }
+    }
+   }
   }
  ]
 }
