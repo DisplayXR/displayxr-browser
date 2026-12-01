@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1796109749,
- "generated": "2026-12-01T07:22:29Z",
- "expires": "2026-12-31T07:22:29Z",
+ "serial": 1796110062,
+ "generated": "2026-12-01T07:27:42Z",
+ "expires": "2026-12-31T07:27:42Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "dee5d0209fb386fd8ceb85549ed6353c7ac8e2a3"
+  "versions_json_sha": "1a44fe254c2b4b7fe4881c640bd2eacdaa708885"
  },
  "publishers": {
   "displayxr": {
@@ -65,7 +65,7 @@
    ],
    "class": "display_processor",
    "registered_id": "leia-sr",
-   "name": "Leia SR display processor",
+   "name": "DXR Leia SR Plug-in",
    "publisher": "displayxr",
    "version": "2.25.0",
    "requires": [
@@ -830,7 +830,7 @@
   {
    "id": "browser",
    "class": "app",
-   "name": "DisplayXR Browser",
+   "name": "DXR Browser",
    "publisher": "displayxr",
    "version": "1.11.1",
    "requires": [
@@ -882,7 +882,7 @@
    ],
    "class": "conversion_provider",
    "registered_id": "open-conversion",
-   "name": "Open conversion provider",
+   "name": "DXR Open Conversion",
    "summary": "2D-to-3D conversion with open models. Needs no vendor software.",
    "publisher": "displayxr",
    "version": "0.2.5",
@@ -923,7 +923,7 @@
    ],
    "class": "conversion_provider",
    "registered_id": "leia-conversion",
-   "name": "Leia conversion",
+   "name": "DXR Leia Conversion",
    "summary": "2D-to-3D conversion from the display maker.",
    "publisher": "displayxr",
    "version": "0.1.1",
@@ -980,7 +980,7 @@
    "id": "ultraleap",
    "class": "input_provider",
    "registered_id": "ultraleap",
-   "name": "Ultraleap hands",
+   "name": "DXR Ultraleap Hands",
    "summary": "Hand tracking from an Ultraleap camera, as controllers and hand joints.",
    "publisher": "displayxr",
    "version": "0.1.1",
@@ -1041,7 +1041,7 @@
    ],
    "class": "workspace_controller",
    "registered_id": "shell",
-   "name": "DisplayXR Shell",
+   "name": "DXR Shell",
    "summary": "Spatial desktop: several 3D apps side by side in one workspace, opened with a keyboard shortcut.",
    "publisher": "displayxr",
    "version": "2.4.2",
@@ -1094,7 +1094,7 @@
    ],
    "class": "model_builder",
    "registered_id": "open-model-builder",
-   "name": "Model builder",
+   "name": "DXR Model Builder",
    "summary": "Builds research-only 2D-to-3D models on this PC from their official files. Builds nothing by itself.",
    "publisher": "displayxr",
    "version": "1.0.0",
