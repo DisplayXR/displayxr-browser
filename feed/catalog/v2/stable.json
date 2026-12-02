@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "serial": 1796192069,
- "generated": "2026-12-02T06:14:29Z",
- "expires": "2027-01-01T06:14:29Z",
+ "serial": 1796194593,
+ "generated": "2026-12-02T06:56:33Z",
+ "expires": "2027-01-01T06:56:33Z",
  "channel": "stable",
  "source": {
   "versions_json_sha": "590f342579c9d2046e14f86342f4aed1e73d4549"
@@ -944,7 +944,35 @@
        "min": "0.4.6",
        "note": "registered by its own installer; a copy found only on PATH or through an environment variable is not seen by this rule"
       }
-     ]
+     ],
+     "asset": {
+      "windows-x64": {
+       "version": "0.5.1",
+       "file": "NeurD-Runtime-0.5.1+214.4278742-leia-win64.exe",
+       "size": 279389632,
+       "sha256": "83e69d0a3f6ae761fe72886827938ed540729bc1c59bbf62abaaf2c7de631dc1",
+       "urls": [
+        "https://github.com/LeiaInc/NeurD-Runtime/releases/download/v0.5.1-leia1/NeurD-Runtime-0.5.1%2B214.4278742-leia-win64.exe",
+        "https://api.github.com/repos/LeiaInc/NeurD-Runtime/releases/assets/821025348"
+       ],
+       "signature": {
+        "kind": "authenticode",
+        "signer": "Leia, Inc."
+       },
+       "installer": {
+        "kind": "exe",
+        "args": [
+         "/S"
+        ],
+        "scope": "machine",
+        "elevation": "required"
+       },
+       "installed": {
+        "kind": "registry_sz",
+        "path": "HKLM\\SOFTWARE\\LeiaInc\\NeurD\\Version"
+       }
+      }
+     }
     }
    ],
    "assets": {
