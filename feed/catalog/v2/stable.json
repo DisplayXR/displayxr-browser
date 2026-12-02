@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1796239297,
- "generated": "2026-12-02T19:21:37Z",
- "expires": "2027-01-01T19:21:37Z",
+ "serial": 1796239679,
+ "generated": "2026-12-02T19:27:59Z",
+ "expires": "2027-01-01T19:27:59Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "3551c1afe7eee5e9a2a5a44c1f3d3191123ed60c"
+  "versions_json_sha": "84e923dfc7f93f9ba407f7615fae444d2c301614"
  },
  "publishers": {
   "displayxr": {
@@ -76,13 +76,13 @@
    ],
    "assets": {
     "windows-x64": {
-     "version": "2.26.0",
-     "file": "DisplayXRLeiaSRSetup-2.26.0.exe",
-     "size": 1005264,
-     "sha256": "34589885ff78b3eca757d17c23e4ec351e3b68e4f486189557956096e201c2ad",
+     "version": "2.27.0",
+     "file": "DisplayXRLeiaSRSetup-2.27.0.exe",
+     "size": 1005256,
+     "sha256": "a718e5a8b6a0e6580536611650699c55d6af6b34179f7f7f62252c2dd8bfbd6b",
      "urls": [
-      "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.26.0/DisplayXRLeiaSRSetup-2.26.0.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-leia-plugin/releases/assets/816511549"
+      "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.27.0/DisplayXRLeiaSRSetup-2.27.0.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-leia-plugin/releases/assets/823722412"
      ],
      "signature": {
       "kind": "authenticode",
@@ -832,7 +832,7 @@
    "class": "app",
    "name": "DXR Browser",
    "publisher": "displayxr",
-   "version": "1.13.0",
+   "version": "1.13.1",
    "requires": [
     {
      "kind": "runtime",
@@ -841,13 +841,13 @@
    ],
    "assets": {
     "windows-x64": {
-     "version": "1.13.0",
-     "file": "DisplayXR-Browser-Setup-1.13.0.exe",
-     "size": 222625048,
-     "sha256": "fd002796c9eb148ad42f69c5e940daded83e81d48e658874139f71b90bfcafe5",
+     "version": "1.13.1",
+     "file": "DisplayXR-Browser-Setup-1.13.1.exe",
+     "size": 222625680,
+     "sha256": "972b2a33118828c56781f31ec01c7c14e7863942084547db83169c007c92a5cc",
      "urls": [
-      "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.13.0/DisplayXR-Browser-Setup-1.13.0.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-browser/releases/assets/821445094"
+      "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.13.1/DisplayXR-Browser-Setup-1.13.1.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-browser/releases/assets/823723293"
      ],
      "signature": {
       "kind": "authenticode",
