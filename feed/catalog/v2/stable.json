@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "serial": 1796240018,
- "generated": "2026-12-02T19:33:38Z",
- "expires": "2027-01-01T19:33:38Z",
+ "serial": 1796240268,
+ "generated": "2026-12-02T19:37:48Z",
+ "expires": "2027-01-01T19:37:48Z",
  "channel": "stable",
  "source": {
   "versions_json_sha": "0a6fee40302fd3259f97bb4a5c4b5755d8aeb79e"
@@ -844,10 +844,10 @@
      "version": "1.13.1",
      "file": "DisplayXR-Browser-Setup-1.13.1.exe",
      "size": 222625680,
-     "sha256": "972b2a33118828c56781f31ec01c7c14e7863942084547db83169c007c92a5cc",
+     "sha256": "1f8e4083402abcb9d80c93a828a36e0a6b009aa008efd358d003099f85a50447",
      "urls": [
       "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.13.1/DisplayXR-Browser-Setup-1.13.1.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-browser/releases/assets/823723293"
+      "https://api.github.com/repos/DisplayXR/displayxr-browser/releases/assets/823760310"
      ],
      "signature": {
       "kind": "authenticode",
@@ -1384,7 +1384,42 @@
      "kind": "runtime",
      "version": ">=1.3.0"
     }
-   ]
+   ],
+   "assets": {
+    "windows-x64": {
+     "version": "0.12.2",
+     "file": "DisplayXREarthViewSetup-0.12.2.exe",
+     "size": 31938912,
+     "sha256": "7d9b2e7187bda379a921510e745b44a4bfedf910505c04b42497e29f889354c4",
+     "urls": [
+      "https://github.com/DisplayXR/displayxr-demo-earthview/releases/download/v0.12.2/DisplayXREarthViewSetup-0.12.2.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-demo-earthview/releases/assets/823765650"
+     ],
+     "signature": {
+      "kind": "authenticode",
+      "signer": "Leia, Inc."
+     },
+     "installer": {
+      "kind": "exe",
+      "args": [
+       "/S"
+      ],
+      "scope": "machine",
+      "elevation": "required"
+     },
+     "installed": {
+      "kind": "registry_sz",
+      "path": "HKLM\\Software\\DisplayXR\\Demos\\EarthView\\Version"
+     },
+     "uninstall": {
+      "kind": "registry_command",
+      "path": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\DisplayXREarthView\\UninstallString",
+      "args": [
+       "/S"
+      ]
+     }
+    }
+   }
   }
  ]
 }
