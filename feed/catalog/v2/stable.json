@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "serial": 1796240778,
- "generated": "2026-12-02T19:46:18Z",
- "expires": "2027-01-01T19:46:18Z",
+ "serial": 1796241403,
+ "generated": "2026-12-02T19:56:43Z",
+ "expires": "2027-01-01T19:56:43Z",
  "channel": "stable",
  "source": {
   "versions_json_sha": "b04eedcdd4f5df50743176946dd46ccec6512ebd"
@@ -30,13 +30,13 @@
    "version": "2.72.0",
    "assets": {
     "windows-x64": {
-     "version": "2.71.1",
-     "file": "DisplayXRSetup-2.71.1.exe",
-     "size": 50721344,
-     "sha256": "ef820a28d5b504e1081813786ef0947ca12a4565d29dbaffdc2adefa92662f0e",
+     "version": "2.72.0",
+     "file": "DisplayXRSetup-2.72.0.exe",
+     "size": 50723336,
+     "sha256": "d5f6246dc50a620e69693a74275c13a9b56dc24eab5d1e25869a0b27b5e5b704",
      "urls": [
-      "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.71.1/DisplayXRSetup-2.71.1.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-runtime/releases/assets/821538630"
+      "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.72.0/DisplayXRSetup-2.72.0.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-runtime/releases/assets/823834196"
      ],
      "signature": {
       "kind": "authenticode",
@@ -948,12 +948,12 @@
      "asset": {
       "windows-x64": {
        "version": "0.5.1",
-       "file": "NeurD-Runtime-0.5.1+214.4278742-leia-win64.exe",
-       "size": 279389632,
-       "sha256": "83e69d0a3f6ae761fe72886827938ed540729bc1c59bbf62abaaf2c7de631dc1",
+       "file": "NeurD-Runtime-0.5.1+215.ba5bb3b-leia-win64.exe",
+       "size": 279374384,
+       "sha256": "47a43f8215530ee11d72059ec545b0f6884d5ae7603129fe9c29b725dd8e6ff8",
        "urls": [
-        "https://github.com/LeiaInc/NeurD-Runtime/releases/download/v0.5.1-leia1/NeurD-Runtime-0.5.1%2B214.4278742-leia-win64.exe",
-        "https://api.github.com/repos/LeiaInc/NeurD-Runtime/releases/assets/821025348"
+        "https://github.com/LeiaInc/NeurD-Runtime/releases/download/v0.5.1-leia2/NeurD-Runtime-0.5.1%2B215.ba5bb3b-leia-win64.exe",
+        "https://api.github.com/repos/LeiaInc/NeurD-Runtime/releases/assets/823833066"
        ],
        "signature": {
         "kind": "authenticode",
