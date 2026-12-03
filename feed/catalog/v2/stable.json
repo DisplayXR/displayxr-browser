@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1796265130,
- "generated": "2026-12-03T02:32:10Z",
- "expires": "2027-01-02T02:32:10Z",
+ "serial": 1796269719,
+ "generated": "2026-12-03T03:48:39Z",
+ "expires": "2027-01-02T03:48:39Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "7b75a69d120d1e8428d99756fc79e9aacaf15ea6"
+  "versions_json_sha": "bfd6fa9ddb9f61cdce4583fa70774ff46456f9dd"
  },
  "publishers": {
   "displayxr": {
@@ -1311,7 +1311,42 @@
    "name": "DXR Media Player",
    "summary": "Demo app: plays stereo photos and videos.",
    "publisher": "displayxr",
-   "version": "1.26.1"
+   "version": "1.26.1",
+   "assets": {
+    "windows-x64": {
+     "version": "1.26.1",
+     "file": "DisplayXRMediaPlayerSetup-1.26.1.exe",
+     "size": 8651976,
+     "sha256": "1c8384647d32fd2094502348446fa672c6ccbc6a0cfc0084603fa926f2d4a53c",
+     "urls": [
+      "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/download/v1.26.1/DisplayXRMediaPlayerSetup-1.26.1.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-demo-mediaplayer/releases/assets/825376503"
+     ],
+     "signature": {
+      "kind": "authenticode",
+      "signer": "Leia, Inc."
+     },
+     "installer": {
+      "kind": "exe",
+      "args": [
+       "/S"
+      ],
+      "scope": "machine",
+      "elevation": "required"
+     },
+     "installed": {
+      "kind": "registry_sz",
+      "path": "HKLM\\Software\\DisplayXR\\Demos\\MediaPlayer\\Version"
+     },
+     "uninstall": {
+      "kind": "registry_command",
+      "path": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\DisplayXRMediaPlayer\\UninstallString",
+      "args": [
+       "/S"
+      ]
+     }
+    }
+   }
   },
   {
    "id": "avatar",
@@ -1328,33 +1363,16 @@
      "kind": "runtime",
      "version": ">=1.9.1"
     }
-   ]
-  },
-  {
-   "id": "earthview",
-   "aliases": [
-    "earthview_demo"
-   ],
-   "class": "app",
-   "name": "DXR EarthView",
-   "summary": "Demo app: streams 3D city views. Needs a Google Map Tiles API key.",
-   "publisher": "displayxr",
-   "version": "0.12.2",
-   "requires": [
-    {
-     "kind": "runtime",
-     "version": ">=1.3.0"
-    }
    ],
    "assets": {
     "windows-x64": {
-     "version": "0.12.2",
-     "file": "DisplayXREarthViewSetup-0.12.2.exe",
-     "size": 31938912,
-     "sha256": "7d9b2e7187bda379a921510e745b44a4bfedf910505c04b42497e29f889354c4",
+     "version": "0.15.1",
+     "file": "DisplayXRAvatarSetup-0.15.1.exe",
+     "size": 8856024,
+     "sha256": "5ed93618b9aefcdd6ce47c5fd2d2a02aee7e335c33ab6c1bd2dac002770a0ccd",
      "urls": [
-      "https://github.com/DisplayXR/displayxr-demo-earthview/releases/download/v0.12.2/DisplayXREarthViewSetup-0.12.2.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-demo-earthview/releases/assets/823765650"
+      "https://github.com/DisplayXR/displayxr-demo-avatar/releases/download/v0.15.1/DisplayXRAvatarSetup-0.15.1.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-demo-avatar/releases/assets/825390020"
      ],
      "signature": {
       "kind": "authenticode",
@@ -1370,17 +1388,34 @@
      },
      "installed": {
       "kind": "registry_sz",
-      "path": "HKLM\\Software\\DisplayXR\\Demos\\EarthView\\Version"
+      "path": "HKLM\\Software\\DisplayXR\\Demos\\Avatar\\Version"
      },
      "uninstall": {
       "kind": "registry_command",
-      "path": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\DisplayXREarthView\\UninstallString",
+      "path": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\DisplayXRAvatar\\UninstallString",
       "args": [
        "/S"
       ]
      }
     }
    }
+  },
+  {
+   "id": "earthview",
+   "aliases": [
+    "earthview_demo"
+   ],
+   "class": "app",
+   "name": "DXR EarthView",
+   "summary": "Demo app: streams 3D city views. Needs a Google Map Tiles API key.",
+   "publisher": "displayxr",
+   "version": "0.12.3",
+   "requires": [
+    {
+     "kind": "runtime",
+     "version": ">=1.3.0"
+    }
+   ]
   }
  ]
 }
