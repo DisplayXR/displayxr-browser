@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1796241757,
- "generated": "2026-12-02T20:02:37Z",
- "expires": "2027-01-01T20:02:37Z",
+ "serial": 1796260605,
+ "generated": "2026-12-03T01:16:45Z",
+ "expires": "2027-01-02T01:16:45Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "b04eedcdd4f5df50743176946dd46ccec6512ebd"
+  "versions_json_sha": "04d08e58ceaaa6c8e2ea200fa3cb593ee5a49d65"
  },
  "publishers": {
   "displayxr": {
@@ -945,6 +945,37 @@
        "note": "registered by its own installer; a copy found only on PATH or through an environment variable is not seen by this rule"
       }
      ],
+     "replace": {
+      "when": [
+       [
+        {
+         "kind": "registry_sz_equals",
+         "key": "HKLM\\SOFTWARE\\LeiaInc\\NeurD",
+         "value": "Edition",
+         "equals": "internal"
+        }
+       ],
+       [
+        {
+         "kind": "registry_value_absent",
+         "key": "HKLM\\SOFTWARE\\LeiaInc\\NeurD",
+         "value": "Edition"
+        },
+        {
+         "kind": "file_absent_in_registry_dir",
+         "key": "HKLM\\SOFTWARE\\LeiaInc\\NeurD",
+         "value": "",
+         "file": "LexActivator.dll"
+        },
+        {
+         "kind": "registry_sz_lacks",
+         "key": "HKLM\\SOFTWARE\\LeiaInc\\NeurD",
+         "value": "Version",
+         "substring": "-leia"
+        }
+       ]
+      ]
+     },
      "asset": {
       "windows-x64": {
        "version": "0.5.1",
