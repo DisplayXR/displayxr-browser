@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1796288640,
- "generated": "2026-12-03T09:04:00Z",
- "expires": "2027-01-02T09:04:00Z",
+ "serial": 1796290086,
+ "generated": "2026-12-03T09:28:06Z",
+ "expires": "2027-01-02T09:28:06Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "fe946481d7958eab80006d74ba03dcbd657f7111"
+  "versions_json_sha": "6cab3ff63420a27d4403a867c697b87bcb309f79"
  },
  "publishers": {
   "displayxr": {
@@ -98,7 +98,35 @@
        "note": "an earlier LeiaSR runtime, for example one the display maker installed; left as it is"
       }
      ],
-     "info_url": "https://github.com/LeiaInc/LeiaSR-Runtime"
+     "info_url": "https://github.com/LeiaInc/LeiaSR-Runtime",
+     "asset": {
+      "windows-x64": {
+       "version": "1.39.0",
+       "file": "LeiaSR-Runtime-1.39.0-rc2-QA-win64.exe",
+       "size": 345302656,
+       "sha256": "3570cc8c7ea37aaf9e5ada4f5f970d1b89a8120cb94554fca9e7b79fcd765706",
+       "urls": [
+        "https://leiainc.sharepoint.com/sites/Demo_Windows/_layouts/15/download.aspx?share=IQAwRjY2EZCJSIDpC5VJCl-eAR5pu-5tbyFakpOqHFhHPoM"
+       ],
+       "signature": {
+        "kind": "authenticode",
+        "signer": "Leia, Inc."
+       },
+       "installer": {
+        "kind": "exe",
+        "args": [
+         "/S",
+         "/SOURCE=displayxr"
+        ],
+        "scope": "machine",
+        "elevation": "required"
+       },
+       "installed": {
+        "kind": "registry_sz",
+        "path": "HKLM\\SOFTWARE\\LeiaInc\\LeiaSR\\Install\\InstalledVersion"
+       }
+      }
+     }
     }
    ],
    "assets": {
