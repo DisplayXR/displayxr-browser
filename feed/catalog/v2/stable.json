@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1796293612,
- "generated": "2026-12-03T10:26:52Z",
- "expires": "2027-01-02T10:26:52Z",
+ "serial": 1796296578,
+ "generated": "2026-12-03T11:16:18Z",
+ "expires": "2027-01-02T11:16:18Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "9920765bcfaf4096fb3aaa1225edaaa09670dd60"
+  "versions_json_sha": "ab41de8e222186d80009cf24741c05cf1957db64"
  },
  "publishers": {
   "displayxr": {
@@ -87,14 +87,14 @@
       },
       {
        "kind": "registry_sz_min",
-       "key": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Simulated Reality Platform",
+       "key": "HKLM\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Simulated Reality Platform",
        "value": "DisplayVersion",
        "min": "1.34.8",
        "note": "LeiaSR runtime, by its Add/Remove Programs entry"
       },
       {
-       "kind": "registry_key_exists",
-       "key": "HKLM\\SOFTWARE\\Dimenco\\Simulated Reality",
+       "kind": "service_exists",
+       "name": "SR Service",
        "note": "an earlier LeiaSR runtime, for example one the display maker installed; left as it is"
       }
      ],
