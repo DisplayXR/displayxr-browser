@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1796264283,
- "generated": "2026-12-03T02:18:03Z",
- "expires": "2027-01-02T02:18:03Z",
+ "serial": 1796265047,
+ "generated": "2026-12-03T02:30:47Z",
+ "expires": "2027-01-02T02:30:47Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "3797b834129210b98141918d25eda7cb6b0229f1"
+  "versions_json_sha": "74f726fb16783fe68237c03c972782bfa8152df9"
  },
  "publishers": {
   "displayxr": {
@@ -886,6 +886,34 @@
    "summary": "2D-to-3D conversion with open models. Needs no vendor software.",
    "publisher": "displayxr",
    "version": "0.3.1",
+   "assets": {
+    "windows-x64": {
+     "version": "0.3.1",
+     "file": "DisplayXROpenConversionSetup-0.3.1.exe",
+     "size": 51220728,
+     "sha256": "e6e67440d3d166a13b29361803b08e9240d5af090b5f506e0a365bd4727943b1",
+     "urls": [
+      "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/v0.3.1/DisplayXROpenConversionSetup-0.3.1.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-conversion-open/releases/assets/825113997"
+     ],
+     "signature": {
+      "kind": "authenticode",
+      "signer": "Leia, Inc."
+     },
+     "installer": {
+      "kind": "exe",
+      "args": [
+       "/S"
+      ],
+      "scope": "machine",
+      "elevation": "required"
+     },
+     "installed": {
+      "kind": "registry_sz",
+      "path": "HKLM\\Software\\DisplayXR\\Plugins\\OpenConversion\\Version"
+     }
+    }
+   },
    "recommended": true
   },
   {
@@ -1185,7 +1213,42 @@
      "kind": "runtime",
      "version": ">=1.3.0"
     }
-   ]
+   ],
+   "assets": {
+    "windows-x64": {
+     "version": "1.31.0",
+     "file": "DisplayXRGaussianSplatSetup-1.31.0.exe",
+     "size": 6854592,
+     "sha256": "eb25cf097e3d5e199fe2b765dcf42d8c980ec0b4e30bf99da56ab9e5f97db357",
+     "urls": [
+      "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.31.0/DisplayXRGaussianSplatSetup-1.31.0.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-demo-gaussiansplat/releases/assets/825122706"
+     ],
+     "signature": {
+      "kind": "authenticode",
+      "signer": "Leia, Inc."
+     },
+     "installer": {
+      "kind": "exe",
+      "args": [
+       "/S"
+      ],
+      "scope": "machine",
+      "elevation": "required"
+     },
+     "installed": {
+      "kind": "registry_sz",
+      "path": "HKLM\\Software\\DisplayXR\\Demos\\GaussianSplat\\Version"
+     },
+     "uninstall": {
+      "kind": "registry_command",
+      "path": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\DisplayXRGaussianSplat\\UninstallString",
+      "args": [
+       "/S"
+      ]
+     }
+    }
+   }
   },
   {
    "id": "model-viewer",
@@ -1248,42 +1311,7 @@
    "name": "DXR Media Player",
    "summary": "Demo app: plays stereo photos and videos.",
    "publisher": "displayxr",
-   "version": "1.26.0",
-   "assets": {
-    "windows-x64": {
-     "version": "1.26.0",
-     "file": "DisplayXRMediaPlayerSetup-1.26.0.exe",
-     "size": 8652304,
-     "sha256": "d0cebd192ebfdd8b5e244e9819eb45ea2b43e6b28d8644f260b66e862ba5a986",
-     "urls": [
-      "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/download/v1.26.0/DisplayXRMediaPlayerSetup-1.26.0.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-demo-mediaplayer/releases/assets/821605381"
-     ],
-     "signature": {
-      "kind": "authenticode",
-      "signer": "Leia, Inc."
-     },
-     "installer": {
-      "kind": "exe",
-      "args": [
-       "/S"
-      ],
-      "scope": "machine",
-      "elevation": "required"
-     },
-     "installed": {
-      "kind": "registry_sz",
-      "path": "HKLM\\Software\\DisplayXR\\Demos\\MediaPlayer\\Version"
-     },
-     "uninstall": {
-      "kind": "registry_command",
-      "path": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\DisplayXRMediaPlayer\\UninstallString",
-      "args": [
-       "/S"
-      ]
-     }
-    }
-   }
+   "version": "1.26.1"
   },
   {
    "id": "avatar",
