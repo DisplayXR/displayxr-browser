@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1796264097,
- "generated": "2026-12-03T02:14:57Z",
- "expires": "2027-01-02T02:14:57Z",
+ "serial": 1796264283,
+ "generated": "2026-12-03T02:18:03Z",
+ "expires": "2027-01-02T02:18:03Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "2f87487d2e401400f8bce42187eecc52c6bbb96a"
+  "versions_json_sha": "3797b834129210b98141918d25eda7cb6b0229f1"
  },
  "publishers": {
   "displayxr": {
@@ -1179,48 +1179,13 @@
    "name": "DXR Splat Viewer",
    "summary": "Demo app: views 3D Gaussian splat scenes.",
    "publisher": "displayxr",
-   "version": "1.30.0",
+   "version": "1.31.0",
    "requires": [
     {
      "kind": "runtime",
      "version": ">=1.3.0"
     }
-   ],
-   "assets": {
-    "windows-x64": {
-     "version": "1.30.0",
-     "file": "DisplayXRGaussianSplatSetup-1.30.0.exe",
-     "size": 6854584,
-     "sha256": "d1123e1ae8f8649e0adab8b630c27e49a3409f5a66e4d897ce88cd720278336d",
-     "urls": [
-      "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.30.0/DisplayXRGaussianSplatSetup-1.30.0.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-demo-gaussiansplat/releases/assets/816761657"
-     ],
-     "signature": {
-      "kind": "authenticode",
-      "signer": "Leia, Inc."
-     },
-     "installer": {
-      "kind": "exe",
-      "args": [
-       "/S"
-      ],
-      "scope": "machine",
-      "elevation": "required"
-     },
-     "installed": {
-      "kind": "registry_sz",
-      "path": "HKLM\\Software\\DisplayXR\\Demos\\GaussianSplat\\Version"
-     },
-     "uninstall": {
-      "kind": "registry_command",
-      "path": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\DisplayXRGaussianSplat\\UninstallString",
-      "args": [
-       "/S"
-      ]
-     }
-    }
-   }
+   ]
   },
   {
    "id": "model-viewer",
