@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1796356647,
- "generated": "2026-12-04T03:57:27Z",
- "expires": "2027-01-03T03:57:27Z",
+ "serial": 1796375730,
+ "generated": "2026-12-04T09:15:30Z",
+ "expires": "2027-01-03T09:15:30Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "1c0d1d1ce2698f4b63831ed4d7fc29eafb4f3fa3"
+  "versions_json_sha": "31e5d04f0e15a3b41d3e4fef4780a3d2a03dbd8b"
  },
  "publishers": {
   "displayxr": {
@@ -1211,16 +1211,16 @@
    "name": "DXR Model Builder",
    "summary": "Builds research-only 2D-to-3D models on this PC from their official files. Builds nothing by itself.",
    "publisher": "displayxr",
-   "version": "1.1.1",
+   "version": "1.2.0",
    "assets": {
     "windows-x64": {
-     "version": "1.1.1",
-     "file": "DisplayXRModelBuilderSetup-1.1.1.exe",
-     "size": 245529016,
-     "sha256": "791f363aaa7ec09f1ee79dfc5142a0bdad83e19d76fbe3f1a8b8ee8535dc4eca",
+     "version": "1.2.0",
+     "file": "DisplayXRModelBuilderSetup-1.2.0.exe",
+     "size": 245528656,
+     "sha256": "64f5b49ee988620f304ac338971bc274504673bac823457910f482a3873a00d0",
      "urls": [
-      "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/model-builder-v1.1.1/DisplayXRModelBuilderSetup-1.1.1.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-conversion-open/releases/assets/826594592"
+      "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/model-builder-v1.2.0/DisplayXRModelBuilderSetup-1.2.0.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-conversion-open/releases/assets/831367250"
      ],
      "signature": {
       "kind": "authenticode",
