@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "serial": 1796416826,
- "generated": "2026-12-04T20:40:26Z",
- "expires": "2027-01-03T20:40:26Z",
+ "serial": 1796417051,
+ "generated": "2026-12-04T20:44:11Z",
+ "expires": "2027-01-03T20:44:11Z",
  "channel": "stable",
  "source": {
   "versions_json_sha": "ce790fc26ab57eb9bbedbcf6bc4acc784814a49d"
@@ -1118,7 +1118,35 @@
      ],
      "info_url": "https://www.ultraleap.com/downloads/"
     }
-   ]
+   ],
+   "assets": {
+    "windows-x64": {
+     "version": "0.2.2",
+     "file": "DisplayXRUltraleapSetup-0.2.2.0.exe",
+     "size": 513480,
+     "sha256": "7d5b6bc701d32f3ad28855de0ea70d05b540fc3ef46c47268ce3517ba06befca",
+     "urls": [
+      "https://github.com/DisplayXR/displayxr-ultraleap/releases/download/v0.2.2/DisplayXRUltraleapSetup-0.2.2.0.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-ultraleap/releases/assets/833884135"
+     ],
+     "signature": {
+      "kind": "authenticode",
+      "signer": "Leia, Inc."
+     },
+     "installer": {
+      "kind": "exe",
+      "args": [
+       "/S"
+      ],
+      "scope": "machine",
+      "elevation": "required"
+     },
+     "installed": {
+      "kind": "registry_sz",
+      "path": "HKLM\\Software\\DisplayXR\\Plugins\\Ultraleap\\Version"
+     }
+    }
+   }
   },
   {
    "id": "displayxr-shell",
