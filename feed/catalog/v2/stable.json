@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "serial": 1796418253,
- "generated": "2026-12-04T21:04:13Z",
- "expires": "2027-01-03T21:04:13Z",
+ "serial": 1796432790,
+ "generated": "2026-12-05T01:06:30Z",
+ "expires": "2027-01-04T01:06:30Z",
  "channel": "stable",
  "source": {
   "versions_json_sha": "66a9231fc6d40f7d60f215bc41b8aafcf790449f"
@@ -1034,12 +1034,12 @@
      "asset": {
       "windows-x64": {
        "version": "0.5.1",
-       "file": "NeurD-Runtime-0.5.1+215.ba5bb3b-leia-win64.exe",
-       "size": 279374384,
-       "sha256": "47a43f8215530ee11d72059ec545b0f6884d5ae7603129fe9c29b725dd8e6ff8",
+       "file": "NeurD-Runtime-0.5.1-v0.5.1-rc4-QA+218.1219b29-leia-win64.exe",
+       "size": 279438088,
+       "sha256": "4740e632ff3ae135d44b4a118ab64a170701b827e495b39b497ee5307639b775",
        "urls": [
-        "https://github.com/LeiaInc/NeurD-Runtime/releases/download/v0.5.1-leia2/NeurD-Runtime-0.5.1%2B215.ba5bb3b-leia-win64.exe",
-        "https://api.github.com/repos/LeiaInc/NeurD-Runtime/releases/assets/823833066"
+        "https://github.com/LeiaInc/NeurD-Runtime/releases/download/v0.5.1-rc4/NeurD-Runtime-0.5.1-v0.5.1-rc4-QA%2B218.1219b29-leia-win64.exe",
+        "https://api.github.com/repos/LeiaInc/NeurD-Runtime/releases/assets/834683780"
        ],
        "signature": {
         "kind": "authenticode",
@@ -1058,7 +1058,8 @@
         "path": "HKLM\\SOFTWARE\\LeiaInc\\NeurD\\Version"
        }
       }
-     }
+     },
+     "terms_url": "https://github.com/LeiaInc/NeurD-Runtime/releases/download/v0.5.1-rc4/EULA.txt"
     }
    ],
    "assets": {
