@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1796452582,
- "generated": "2026-12-05T06:36:22Z",
- "expires": "2027-01-04T06:36:22Z",
+ "serial": 1796459565,
+ "generated": "2026-12-05T08:32:45Z",
+ "expires": "2027-01-04T08:32:45Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "996f669d8c4dec79a70b00c24f72936830f80e1c"
+  "versions_json_sha": "3f7da8f70f92b750e7985819a1967b8b344995e9"
  },
  "publishers": {
   "displayxr": {
@@ -1367,42 +1367,7 @@
    "name": "DXR Media Player",
    "summary": "Demo app: plays stereo photos and videos.",
    "publisher": "displayxr",
-   "version": "1.26.2",
-   "assets": {
-    "windows-x64": {
-     "version": "1.26.2",
-     "file": "DisplayXRMediaPlayerSetup-1.26.2.exe",
-     "size": 8652328,
-     "sha256": "ca5e373978d08793828ab30891fe89777d233b19a994b5836dfd37396f5c37ca",
-     "urls": [
-      "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/download/v1.26.2/DisplayXRMediaPlayerSetup-1.26.2.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-demo-mediaplayer/releases/assets/833231700"
-     ],
-     "signature": {
-      "kind": "authenticode",
-      "signer": "Leia, Inc."
-     },
-     "installer": {
-      "kind": "exe",
-      "args": [
-       "/S"
-      ],
-      "scope": "machine",
-      "elevation": "required"
-     },
-     "installed": {
-      "kind": "registry_sz",
-      "path": "HKLM\\Software\\DisplayXR\\Demos\\MediaPlayer\\Version"
-     },
-     "uninstall": {
-      "kind": "registry_command",
-      "path": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\DisplayXRMediaPlayer\\UninstallString",
-      "args": [
-       "/S"
-      ]
-     }
-    }
-   }
+   "version": "1.27.0"
   },
   {
    "id": "avatar",
