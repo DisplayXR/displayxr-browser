@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1796459565,
- "generated": "2026-12-05T08:32:45Z",
- "expires": "2027-01-04T08:32:45Z",
+ "serial": 1796460351,
+ "generated": "2026-12-05T08:45:51Z",
+ "expires": "2027-01-04T08:45:51Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "3f7da8f70f92b750e7985819a1967b8b344995e9"
+  "versions_json_sha": "172d54dbabdf16bb95bbfaee1556161781296d21"
  },
  "publishers": {
   "displayxr": {
@@ -126,7 +126,8 @@
         "path": "HKLM\\SOFTWARE\\LeiaInc\\LeiaSR\\Install\\InstalledVersion"
        }
       }
-     }
+     },
+     "terms_url": "https://leiainc.sharepoint.com/sites/Demo_Windows/_layouts/15/download.aspx?share=IQCGbOX2n55HRrUS5fxVGST2ASFjFPK0IO7xwg6mEdswN_0"
     }
    ],
    "assets": {
@@ -1367,7 +1368,42 @@
    "name": "DXR Media Player",
    "summary": "Demo app: plays stereo photos and videos.",
    "publisher": "displayxr",
-   "version": "1.27.0"
+   "version": "1.27.0",
+   "assets": {
+    "windows-x64": {
+     "version": "1.27.0",
+     "file": "DisplayXRMediaPlayerSetup-1.27.0.exe",
+     "size": 8653768,
+     "sha256": "b917af21dff7631bec1131bd384479f67f2e8ab9e924d7c64ad7c8d0ed05c213",
+     "urls": [
+      "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/download/v1.27.0/DisplayXRMediaPlayerSetup-1.27.0.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-demo-mediaplayer/releases/assets/835920264"
+     ],
+     "signature": {
+      "kind": "authenticode",
+      "signer": "Leia, Inc."
+     },
+     "installer": {
+      "kind": "exe",
+      "args": [
+       "/S"
+      ],
+      "scope": "machine",
+      "elevation": "required"
+     },
+     "installed": {
+      "kind": "registry_sz",
+      "path": "HKLM\\Software\\DisplayXR\\Demos\\MediaPlayer\\Version"
+     },
+     "uninstall": {
+      "kind": "registry_command",
+      "path": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\DisplayXRMediaPlayer\\UninstallString",
+      "args": [
+       "/S"
+      ]
+     }
+    }
+   }
   },
   {
    "id": "avatar",
