@@ -2,67 +2,71 @@
   "schema": 1,
   "channel": "stable",
   "latest": {
-    "version": "1.13.1",
+    "version": "1.13.2",
     "chromium": "158.0.8127.18",
-    "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.13.1/DisplayXR-Browser-Setup-1.13.1.exe",
-    "sha256": "1f8e4083402abcb9d80c93a828a36e0a6b009aa008efd358d003099f85a50447",
-    "size": 222625680,
-    "released": "2026-12-02T19:26:57Z",
+    "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.13.2/DisplayXR-Browser-Setup-1.13.2.exe",
+    "sha256": "ba294ee7b69a044fb1069f8c7e78b897cae86f92df2aba797895fe65349ffaaa",
+    "size": 222432456,
+    "released": "2026-12-05T18:37:16Z",
     "security": false
   },
   "minimum": "0.0.0",
   "rollout": 100,
   "platforms": {
     "windows": {
-      "version": "1.13.1",
+      "version": "1.13.2",
       "chromium": "158.0.8127.18",
-      "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.13.1/DisplayXR-Browser-Setup-1.13.1.exe",
-      "sha256": "1f8e4083402abcb9d80c93a828a36e0a6b009aa008efd358d003099f85a50447",
-      "size": 222625680,
-      "published": "2026-12-02T19:26:57Z",
+      "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.13.2/DisplayXR-Browser-Setup-1.13.2.exe",
+      "sha256": "ba294ee7b69a044fb1069f8c7e78b897cae86f92df2aba797895fe65349ffaaa",
+      "size": 222432456,
+      "published": "2026-12-05T18:37:16Z",
       "security": false,
       "rollout": 100,
-      "notes": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.13.1"
+      "notes": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.13.2",
+      "min_runtime": "2.62.0"
     },
     "android": {
-      "version": "1.13.1",
+      "version": "1.13.2",
       "chromium": "158.0.8127.18",
-      "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.13.1/DisplayXR-Browser-1.13.1-android-arm64.apk",
-      "sha256": "506651bc556a2224af72a334b787375cfd8a8d7e87806ef73f8656d40ae65bda",
-      "size": 353543892,
-      "published": "2026-12-02T19:26:57Z",
+      "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.13.2/DisplayXR-Browser-1.13.2-android-arm64.apk",
+      "sha256": "fa6f3a3ea07a3c4811b39c9f74e649663fe986cd1b13338c31a3ce8380c9024d",
+      "size": 353609428,
+      "published": "2026-12-05T18:37:16Z",
       "security": false,
       "rollout": 100,
-      "notes": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.13.1"
+      "notes": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.13.2",
+      "min_runtime": "2.62.0"
     },
     "linux": {
-      "version": "1.13.1",
+      "version": "1.13.2",
       "chromium": "158.0.8127.18",
-      "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.13.1/displayxr-browser_1.13.1-1_amd64.deb",
-      "sha256": "5ffe8cc86a9c3157d66974aec456073fa12fbd0ea6f21b347a4b4a070bf7fb37",
-      "size": 137572336,
-      "published": "2026-12-02T19:26:57Z",
+      "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.13.2/displayxr-browser_1.13.2-1_amd64.deb",
+      "sha256": "ffd5200b7648e096079a171033a11eab082f80d063c3c6a90310a0aa86bbb8a4",
+      "size": 137563880,
+      "published": "2026-12-05T18:37:16Z",
       "security": false,
       "rollout": 100,
-      "notes": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.13.1",
+      "notes": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.13.2",
+      "min_runtime": "2.62.0",
       "apt": {
         "package": "displayxr-browser",
-        "deb": "displayxr-browser_1.13.1-1_amd64.deb",
+        "deb": "displayxr-browser_1.13.2-1_amd64.deb",
         "deb_pattern": "<package>_<version>_<arch>.deb (Debian convention; e.g. displayxr-browser_1.2.0-1_amd64.deb)",
-        "install": "sudo apt install ./displayxr-browser_1.13.1-1_amd64.deb",
+        "install": "sudo apt install ./displayxr-browser_1.13.2-1_amd64.deb",
         "updater": "apt/dpkg is the updater on Linux: install or upgrade with `sudo apt install ./<deb>` (a newer .deb upgrades in place). This entry is advertisement only \u2014 the browser never downloads or installs anything from it."
       }
     },
     "macos": {
-      "version": "1.13.1",
+      "version": "1.13.2",
       "chromium": "158.0.8127.18",
-      "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.13.1/DisplayXR-Browser-1.13.1-mac-arm64.dmg",
-      "sha256": "b656275f7bfafd02a960190df0154d74fc3e24b9b810d71f322c5104e7a83608",
-      "size": 227594449,
-      "published": "2026-12-02T19:26:57Z",
+      "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.13.2/DisplayXR-Browser-1.13.2-mac-arm64.dmg",
+      "sha256": "535eec7ed2c917ed5aa3e03069235d4dab5297ea0bce6d515f46e8221daa68b2",
+      "size": 227592604,
+      "published": "2026-12-05T18:37:16Z",
       "security": false,
       "rollout": 100,
-      "notes": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.13.1"
+      "notes": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.13.2",
+      "min_runtime": "2.53.0"
     }
   }
 }
