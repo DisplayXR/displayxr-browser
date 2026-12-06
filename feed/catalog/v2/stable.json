@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1796534379,
- "generated": "2026-12-06T05:19:39Z",
- "expires": "2027-01-05T05:19:39Z",
+ "serial": 1796534577,
+ "generated": "2026-12-06T05:22:57Z",
+ "expires": "2027-01-05T05:22:57Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "71a82a257ee493bde442344d4cc58e9d5c124882"
+  "versions_json_sha": "1064d36886745b1b10d924a00667c4fcd57e5d2c"
  },
  "publishers": {
   "displayxr": {
@@ -1431,48 +1431,13 @@
    "name": "DXR EarthView",
    "summary": "Demo app: streams 3D city views. Needs a Google Map Tiles API key.",
    "publisher": "displayxr",
-   "version": "0.12.3",
+   "version": "0.12.4",
    "requires": [
     {
      "kind": "runtime",
      "version": ">=1.3.0"
     }
-   ],
-   "assets": {
-    "windows-x64": {
-     "version": "0.12.3",
-     "file": "DisplayXREarthViewSetup-0.12.3.exe",
-     "size": 31938368,
-     "sha256": "3879f10552be5b73e0800c200f3589c25199b3a0793674beb4f2b3e4ce59368e",
-     "urls": [
-      "https://github.com/DisplayXR/displayxr-demo-earthview/releases/download/v0.12.3/DisplayXREarthViewSetup-0.12.3.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-demo-earthview/releases/assets/825402257"
-     ],
-     "signature": {
-      "kind": "authenticode",
-      "signer": "Leia, Inc."
-     },
-     "installer": {
-      "kind": "exe",
-      "args": [
-       "/S"
-      ],
-      "scope": "machine",
-      "elevation": "required"
-     },
-     "installed": {
-      "kind": "registry_sz",
-      "path": "HKLM\\Software\\DisplayXR\\Demos\\EarthView\\Version"
-     },
-     "uninstall": {
-      "kind": "registry_command",
-      "path": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\DisplayXREarthView\\UninstallString",
-      "args": [
-       "/S"
-      ]
-     }
-    }
-   }
+   ]
   }
  ]
 }
