@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "serial": 1796641214,
- "generated": "2026-12-07T11:00:14Z",
- "expires": "2027-01-06T11:00:14Z",
+ "serial": 1796666267,
+ "generated": "2026-12-07T17:57:47Z",
+ "expires": "2027-01-06T17:57:47Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "1bbc0793bda9f96aa2274d5922b95a6e8bda0192"
+  "versions_json_sha": "925f89291d40658a6c8fe2b90b5cd6b990f7927a"
  },
  "signers": {
   "windows": [
@@ -33,7 +33,7 @@
    }
   },
   "leia_plugin": {
-   "recommended": "2.31.0",
+   "recommended": "2.31.1",
    "kind": "display_plugin",
    "requires": {
     "runtime": ">=2.70.9"
