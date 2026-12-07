@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1796632140,
- "generated": "2026-12-07T08:29:00Z",
- "expires": "2027-01-06T08:29:00Z",
+ "serial": 1796632677,
+ "generated": "2026-12-07T08:37:57Z",
+ "expires": "2027-01-06T08:37:57Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "4bdba7dd5b7eb67731f4704d7078ae5ac5262d54"
+  "versions_json_sha": "4321e0d1b302237cba1b82daf57dc68f2e1bf1d8"
  },
  "publishers": {
   "displayxr": {
@@ -982,7 +982,7 @@
    "name": "DXR Leia Conversion",
    "summary": "2D-to-3D conversion from the display maker.",
    "publisher": "displayxr",
-   "version": "0.2.0",
+   "version": "0.3.0",
    "requires": [
     {
      "kind": "runtime",
@@ -1062,35 +1062,7 @@
      },
      "terms_url": "https://github.com/LeiaInc/NeurD-Runtime/releases/download/v0.5.1-rc4/EULA.txt"
     }
-   ],
-   "assets": {
-    "windows-x64": {
-     "version": "0.2.0",
-     "file": "DisplayXRLeiaConversionSetup-0.2.0.exe",
-     "size": 653328,
-     "sha256": "1f03dd4bff885fb07fd7e0a0050cd9ee9b8e3104c286f280178463aa5dbe44af",
-     "urls": [
-      "https://github.com/DisplayXR/displayxr-leia-conversion/releases/download/v0.2.0/DisplayXRLeiaConversionSetup-0.2.0.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-leia-conversion/releases/assets/816547563"
-     ],
-     "signature": {
-      "kind": "authenticode",
-      "signer": "Leia, Inc."
-     },
-     "installer": {
-      "kind": "exe",
-      "args": [
-       "/S"
-      ],
-      "scope": "machine",
-      "elevation": "required"
-     },
-     "installed": {
-      "kind": "registry_sz",
-      "path": "HKLM\\Software\\DisplayXR\\Plugins\\LeiaConversion\\Version"
-     }
-    }
-   }
+   ]
   },
   {
    "id": "ultraleap",
