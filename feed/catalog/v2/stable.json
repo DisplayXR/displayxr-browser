@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1796719816,
- "generated": "2026-12-08T08:50:16Z",
- "expires": "2027-01-07T08:50:16Z",
+ "serial": 1796723382,
+ "generated": "2026-12-08T09:49:42Z",
+ "expires": "2027-01-07T09:49:42Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "e2a9040a464dc7c07eb4097719f663ec303d604e"
+  "versions_json_sha": "072f8911c3c771e18434040e3a97883ffcc18086"
  },
  "publishers": {
   "displayxr": {
@@ -16,6 +16,13 @@
      {
       "kind": "authenticode",
       "subject_cn": "Leia, Inc."
+     }
+    ],
+    "linux-x86_64": [
+     {
+      "kind": "ed25519",
+      "key_id": "ab667d39",
+      "public_key": "34UmxadUQEDyxb4Xf4AkcaHESzk7gU3qgs6+BpxlqFw="
      }
     ]
    }
@@ -1246,6 +1253,33 @@
       "args": [
        "/S"
       ]
+     }
+    },
+    "linux-x86_64": {
+     "version": "1.2.0",
+     "file": "displayxr-model-builder_1.2.0_amd64.deb",
+     "size": 257514500,
+     "sha256": "19b1864925a8c317687fac73593d22a905111a96fa8fe75e918e698129817a75",
+     "urls": [
+      "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/model-builder-v1.2.0/displayxr-model-builder_1.2.0_amd64.deb",
+      "https://api.github.com/repos/DisplayXR/displayxr-conversion-open/releases/assets/831263287"
+     ],
+     "signature": {
+      "kind": "ed25519",
+      "key_id": "ab667d39"
+     },
+     "installer": {
+      "kind": "deb",
+      "scope": "machine",
+      "elevation": "required"
+     },
+     "installed": {
+      "kind": "dpkg",
+      "package": "displayxr-model-builder"
+     },
+     "uninstall": {
+      "kind": "package",
+      "name": "displayxr-model-builder"
      }
     }
    },
