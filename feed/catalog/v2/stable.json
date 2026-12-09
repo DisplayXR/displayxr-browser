@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "serial": 1796781359,
- "generated": "2026-12-09T01:55:59Z",
- "expires": "2027-01-08T01:55:59Z",
+ "serial": 1796782352,
+ "generated": "2026-12-09T02:12:32Z",
+ "expires": "2027-01-08T02:12:32Z",
  "channel": "stable",
  "source": {
   "versions_json_sha": "c0707b8407de30f88ebe1cde2aa6ae62246258b7"
@@ -1069,7 +1069,35 @@
      },
      "terms_url": "https://github.com/LeiaInc/NeurD-Runtime/releases/download/v0.5.1-rc4/EULA.txt"
     }
-   ]
+   ],
+   "assets": {
+    "windows-x64": {
+     "version": "0.4.0",
+     "file": "DisplayXRLeiaConversionSetup-0.4.0.exe",
+     "size": 662416,
+     "sha256": "5f277c20ddd119e56f84debd92f494e049ef653e8395fad43c531d383db5ff8e",
+     "urls": [
+      "https://github.com/DisplayXR/displayxr-leia-conversion/releases/download/v0.4.0/DisplayXRLeiaConversionSetup-0.4.0.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-leia-conversion/releases/assets/853254530"
+     ],
+     "signature": {
+      "kind": "authenticode",
+      "signer": "Leia, Inc."
+     },
+     "installer": {
+      "kind": "exe",
+      "args": [
+       "/S"
+      ],
+      "scope": "machine",
+      "elevation": "required"
+     },
+     "installed": {
+      "kind": "registry_sz",
+      "path": "HKLM\\Software\\DisplayXR\\Plugins\\LeiaConversion\\Version"
+     }
+    }
+   }
   },
   {
    "id": "ultraleap",
