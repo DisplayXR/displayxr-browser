@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "serial": 1796782352,
- "generated": "2026-12-09T02:12:32Z",
- "expires": "2027-01-08T02:12:32Z",
+ "serial": 1796794665,
+ "generated": "2026-12-09T05:37:45Z",
+ "expires": "2027-01-08T05:37:45Z",
  "channel": "stable",
  "source": {
   "versions_json_sha": "c0707b8407de30f88ebe1cde2aa6ae62246258b7"
@@ -109,9 +109,9 @@
      "asset": {
       "windows-x64": {
        "version": "1.39.0",
-       "file": "LeiaSR-Runtime-1.39.0-rc3-QA-win64.exe",
-       "size": 271559584,
-       "sha256": "301fea0172a2b449bcba9534fd42f00032433736f093d8b585f5a8c612ab055b",
+       "file": "LeiaSR-Runtime-1.39.0-rc4-QA-win64.exe",
+       "size": 271181496,
+       "sha256": "14197c98c02d812ef210d80dd0a1b6e983c4ed12c17f197dbf5cff403534a78f",
        "urls": [
         "https://leiainc.sharepoint.com/sites/Demo_Windows/_layouts/15/download.aspx?share=IQAwRjY2EZCJSIDpC5VJCl-eAR5pu-5tbyFakpOqHFhHPoM"
        ],
