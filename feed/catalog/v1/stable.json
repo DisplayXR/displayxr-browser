@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "serial": 1796893752,
- "generated": "2026-12-10T09:09:12Z",
- "expires": "2027-01-09T09:09:12Z",
+ "serial": 1796893833,
+ "generated": "2026-12-10T09:10:33Z",
+ "expires": "2027-01-09T09:10:33Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "85066c7b9037e51cef69b48c8f573f4a91d34781"
+  "versions_json_sha": "29fef2218854f5a05f6ecb72ff55fcb0ddeb0340"
  },
  "signers": {
   "windows": [
@@ -14,7 +14,7 @@
  },
  "components": {
   "runtime": {
-   "recommended": "2.75.3",
+   "recommended": "2.75.4",
    "windows": {
     "version": "2.75.3",
     "file": "DisplayXRSetup-2.75.3.exe",
