@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1796901721,
- "generated": "2026-12-10T11:22:01Z",
- "expires": "2027-01-09T11:22:01Z",
+ "serial": 1796904465,
+ "generated": "2026-12-10T12:07:45Z",
+ "expires": "2027-01-09T12:07:45Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "29fef2218854f5a05f6ecb72ff55fcb0ddeb0340"
+  "versions_json_sha": "11eeb94f2eca855df3dcc233bd1d89e79e4cca41"
  },
  "publishers": {
   "displayxr": {
@@ -931,7 +931,7 @@
    "class": "app",
    "name": "DXR Browser",
    "publisher": "displayxr",
-   "version": "1.14.2",
+   "version": "1.14.3",
    "requires": [
     {
      "kind": "runtime",
@@ -940,13 +940,13 @@
    ],
    "assets": {
     "windows-x64": {
-     "version": "1.14.2",
-     "file": "DisplayXR-Browser-Setup-1.14.2.exe",
-     "size": 222672312,
-     "sha256": "7427fa59f5267cf7f90a6bfd775e42899fc4c7066252ea27d466cd6f95bc1c89",
+     "version": "1.14.3",
+     "file": "DisplayXR-Browser-Setup-1.14.3.exe",
+     "size": 222681832,
+     "sha256": "fc1c9f712a54d2dbfc39f14d3c3ea33c673f5277b4fbfca3d8312cef051fe2a5",
      "urls": [
-      "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.14.2/DisplayXR-Browser-Setup-1.14.2.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-browser/releases/assets/857001523"
+      "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.14.3/DisplayXR-Browser-Setup-1.14.3.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-browser/releases/assets/860208269"
      ],
      "signature": {
       "kind": "authenticode",
