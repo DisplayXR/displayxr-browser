@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "serial": 1796883092,
- "generated": "2026-12-10T06:11:32Z",
- "expires": "2027-01-09T06:11:32Z",
+ "serial": 1796883327,
+ "generated": "2026-12-10T06:15:27Z",
+ "expires": "2027-01-09T06:15:27Z",
  "channel": "stable",
  "source": {
   "versions_json_sha": "99ad11c0e5c90e2d64f6aec0dffffdc5192eef76"
@@ -1197,7 +1197,42 @@
      "kind": "runtime",
      "version": ">=2.36.0"
     }
-   ]
+   ],
+   "assets": {
+    "windows-x64": {
+     "version": "2.5.1",
+     "file": "DisplayXRShellSetup-2.5.1.exe",
+     "size": 19673384,
+     "sha256": "17339ce38ed14fab4b72efb9fd43aa5b5dad5d787bfacedfea8b09a95c5c1aeb",
+     "urls": [
+      "https://github.com/DisplayXR/displayxr-shell-releases/releases/download/v2.5.1/DisplayXRShellSetup-2.5.1.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-shell-releases/releases/assets/858969535"
+     ],
+     "signature": {
+      "kind": "authenticode",
+      "signer": "Leia, Inc."
+     },
+     "installer": {
+      "kind": "exe",
+      "args": [
+       "/S"
+      ],
+      "scope": "machine",
+      "elevation": "required"
+     },
+     "installed": {
+      "kind": "registry_sz",
+      "path": "HKLM\\Software\\DisplayXR\\WorkspaceControllers\\shell\\Version"
+     },
+     "uninstall": {
+      "kind": "registry_command",
+      "path": "HKLM\\Software\\DisplayXR\\WorkspaceControllers\\shell\\UninstallString",
+      "args": [
+       "/S"
+      ]
+     }
+    }
+   }
   },
   {
    "id": "open-conversion-model-builder",
