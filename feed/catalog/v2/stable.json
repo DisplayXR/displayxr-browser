@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1796846257,
- "generated": "2026-12-09T19:57:37Z",
- "expires": "2027-01-08T19:57:37Z",
+ "serial": 1796881374,
+ "generated": "2026-12-10T05:42:54Z",
+ "expires": "2027-01-09T05:42:54Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "5393b4a7ed15859d3fc869d99f4c8e2ab9bd5154"
+  "versions_json_sha": "a5094be3e5a2462a71b3c4d3374bd3f73c6f7ad7"
  },
  "publishers": {
   "displayxr": {
@@ -1156,6 +1156,30 @@
      }
     }
    }
+  },
+  {
+   "id": "open-tracking",
+   "aliases": [
+    "tracking_open"
+   ],
+   "class": "tracking_provider",
+   "registered_id": "open-tracking",
+   "also_provides": [
+    {
+     "class": "input_provider",
+     "registered_id": "open-tracking-hands"
+    }
+   ],
+   "name": "DXR Open Tracking",
+   "summary": "Head, eye and hand tracking from a webcam, with open models.",
+   "publisher": "displayxr",
+   "version": "0.2.0",
+   "requires": [
+    {
+     "kind": "runtime",
+     "version": ">=2.58.0"
+    }
+   ]
   },
   {
    "id": "displayxr-shell",
