@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1796889761,
- "generated": "2026-12-10T08:02:41Z",
- "expires": "2027-01-09T08:02:41Z",
+ "serial": 1796889847,
+ "generated": "2026-12-10T08:04:07Z",
+ "expires": "2027-01-09T08:04:07Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "99ebf8778c3e279d6d7f7903ef9f37b14ad8dbd1"
+  "versions_json_sha": "e9034a780f45ec8049957cf610873d0f904d1466"
  },
  "publishers": {
   "displayxr": {
@@ -74,7 +74,7 @@
    "registered_id": "leia-sr",
    "name": "DXR Leia SR Plug-in",
    "publisher": "displayxr",
-   "version": "2.31.3",
+   "version": "2.31.4",
    "requires": [
     {
      "kind": "runtime",
@@ -875,10 +875,46 @@
     },
     {
      "kind": "edid",
+     "man": 29188,
+     "prod": 4668,
+     "confidence": "high",
+     "note": "ACR + ACER_BOE_27_REWORK (ZS, ZZ)"
+    },
+    {
+     "kind": "edid",
+     "man": 11596,
+     "prod": 31839,
+     "confidence": "high",
+     "note": "SAM + ODYSSEY_G8_6K32_REWORK (ZU, ZV; customer input)"
+    },
+    {
+     "kind": "edid",
+     "man": 11596,
+     "prod": 31836,
+     "confidence": "high",
+     "note": "SAM + ODYSSEY_G8_6K32_REWORK (ZU, ZV; factory input)"
+    },
+    {
+     "kind": "edid",
      "man": 35658,
      "prod": 14400,
      "confidence": "high",
      "note": "RTK_SRLIGHT"
+    },
+    {
+     "kind": "usb",
+     "vid": 1240,
+     "pid": 60240,
+     "confidence": "high",
+     "note": "SR display FPC (04D8:EB50)"
+    },
+    {
+     "kind": "usb",
+     "vid": 13643,
+     "pid_min": 256,
+     "pid_max": 511,
+     "confidence": "high",
+     "note": "SR display FPC (354B:01xx)"
     },
     {
      "kind": "registry_dword_min",
