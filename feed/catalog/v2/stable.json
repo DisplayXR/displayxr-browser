@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "serial": 1796956563,
- "generated": "2026-12-11T02:36:03Z",
- "expires": "2027-01-10T02:36:03Z",
+ "serial": 1796957578,
+ "generated": "2026-12-11T02:52:58Z",
+ "expires": "2027-01-10T02:52:58Z",
  "channel": "stable",
  "source": {
   "versions_json_sha": "11eeb94f2eca855df3dcc233bd1d89e79e4cca41"
@@ -923,6 +923,28 @@
      "min": 1,
      "confidence": "high",
      "note": "SR platform reports a connected SR device"
+    },
+    {
+     "kind": "probe",
+     "version": "1.0.0",
+     "timeout_s": 15,
+     "confidence": "high",
+     "note": "the display vendor's probe found a connected display",
+     "assets": {
+      "windows-x64": {
+       "file": "leiasr-probe-win64.exe",
+       "size": 372560,
+       "sha256": "cf924d004ccbeaa5a8efef5c121586c42f24f64aa598031d9900baa995ffe1e1",
+       "urls": [
+        "https://github.com/LeiaInc/LeiaSR-Runtime/releases/download/probe-v1.0.0/leiasr-probe-win64.exe",
+        "https://api.github.com/repos/LeiaInc/LeiaSR-Runtime/releases/assets/863403416"
+       ],
+       "signature": {
+        "kind": "authenticode",
+        "signer": "Leia, Inc."
+       }
+      }
+     }
     }
    ]
   },
