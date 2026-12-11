@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1796983595,
- "generated": "2026-12-11T10:06:35Z",
- "expires": "2027-01-10T10:06:35Z",
+ "serial": 1797014131,
+ "generated": "2026-12-11T18:35:31Z",
+ "expires": "2027-01-10T18:35:31Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "76caf217ef50bb8d656e2fe04e1fdadf505b57c6"
+  "versions_json_sha": "7c6cbbac159119c7527b5e2fcb0aaad16ff14d66"
  },
  "publishers": {
   "displayxr": {
@@ -1127,12 +1127,12 @@
      "asset": {
       "windows-x64": {
        "version": "0.5.2",
-       "file": "NeurD-Runtime-0.5.2-v0.5.2-rc5-QA+227.54c7c47-leia-win64.exe",
-       "size": 279630968,
-       "sha256": "f25efb43a997d73a9c6e535ef83f81bbe1d85f2a1589dd0c284b39f8c5f78c77",
+       "file": "NeurD-Runtime-0.5.2-v0.5.2-rc6-QA+228.afbeab2-leia-win64.exe",
+       "size": 279648848,
+       "sha256": "8ce27b481a1b1e03cc0b316f63eda6ef88b1267c0e8c9cc8e03ca5088740db5d",
        "urls": [
-        "https://github.com/LeiaInc/NeurD-Runtime/releases/download/v0.5.2-rc5/NeurD-Runtime-0.5.2-v0.5.2-rc5-QA%2B227.54c7c47-leia-win64.exe",
-        "https://api.github.com/repos/LeiaInc/NeurD-Runtime/releases/assets/863301942"
+        "https://github.com/LeiaInc/NeurD-Runtime/releases/download/v0.5.2-rc6/NeurD-Runtime-0.5.2-v0.5.2-rc6-QA%2B228.afbeab2-leia-win64.exe",
+        "https://api.github.com/repos/LeiaInc/NeurD-Runtime/releases/assets/866672382"
        ],
        "signature": {
         "kind": "authenticode",
@@ -1152,7 +1152,7 @@
        }
       }
      },
-     "terms_url": "https://github.com/LeiaInc/NeurD-Runtime/releases/download/v0.5.2-rc5/EULA.txt"
+     "terms_url": "https://github.com/LeiaInc/NeurD-Runtime/releases/download/v0.5.2-rc6/EULA.txt"
     }
    ],
    "assets": {
