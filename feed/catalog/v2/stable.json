@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1796967278,
- "generated": "2026-12-11T05:34:38Z",
- "expires": "2027-01-10T05:34:38Z",
+ "serial": 1796975575,
+ "generated": "2026-12-11T07:52:55Z",
+ "expires": "2027-01-10T07:52:55Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "b9a3510b8609ca4c5d34419754a49d22ec498257"
+  "versions_json_sha": "52022fc2d8a72bf9de87f660919c271530f83e47"
  },
  "publishers": {
   "displayxr": {
@@ -936,12 +936,39 @@
        "size": 372560,
        "sha256": "cf924d004ccbeaa5a8efef5c121586c42f24f64aa598031d9900baa995ffe1e1",
        "urls": [
-        "https://github.com/LeiaInc/LeiaSR-Runtime/releases/download/probe-v1.0.0/leiasr-probe-win64.exe",
-        "https://api.github.com/repos/LeiaInc/LeiaSR-Runtime/releases/assets/863403416"
+        "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/probe-v1.0.0/leiasr-probe-win64.exe",
+        "https://api.github.com/repos/DisplayXR/displayxr-leia-plugin/releases/assets/863423725"
        ],
        "signature": {
         "kind": "authenticode",
         "signer": "Leia, Inc."
+       }
+      },
+      "linux-x86_64": {
+       "file": "leiasr-probe-linux-x86_64",
+       "size": 1766216,
+       "sha256": "f3090fefa07d069e0c058bae975413daf00aa71cbb4a193b2115cdcb816ba12f",
+       "urls": [
+        "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/probe-v1.0.0/leiasr-probe-linux-x86_64",
+        "https://api.github.com/repos/DisplayXR/displayxr-leia-plugin/releases/assets/863423721"
+       ],
+       "signature": {
+        "kind": "ed25519",
+        "key_id": "ab667d39",
+        "sig": "n6kflaD90D5BD/4vpakkiBW6p42UvzWWx73IhOa9aPJIQ4rzfTRULlyaJwWyJtQ/N2/KXCXZWYObIijFaF7+DA=="
+       }
+      },
+      "macos-arm64": {
+       "file": "leiasr-probe-macos",
+       "size": 492864,
+       "sha256": "d547c7bb7b0bd7b6213b0250153cec09b9ae206d6b9ff840a77c275475716ea3",
+       "urls": [
+        "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/probe-v1.0.0/leiasr-probe-macos",
+        "https://api.github.com/repos/DisplayXR/displayxr-leia-plugin/releases/assets/863423718"
+       ],
+       "signature": {
+        "kind": "developer_id",
+        "team_id": "U94X68N2MW"
        }
       }
      }
