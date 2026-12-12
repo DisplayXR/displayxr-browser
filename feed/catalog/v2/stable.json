@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "serial": 1797106644,
- "generated": "2026-12-12T20:17:24Z",
- "expires": "2027-01-11T20:17:24Z",
+ "serial": 1797106733,
+ "generated": "2026-12-12T20:18:53Z",
+ "expires": "2027-01-11T20:18:53Z",
  "channel": "stable",
  "source": {
   "versions_json_sha": "b0f2c4cab22bfcb01aa1c259372d28ae34f2a44f"
@@ -37,13 +37,13 @@
    "version": "2.76.1",
    "assets": {
     "windows-x64": {
-     "version": "2.76.0",
-     "file": "DisplayXRSetup-2.76.0.exe",
-     "size": 50816352,
-     "sha256": "bb1b3581fe9fd040d60cf10f8cea57a5f5bd17bd110a3bd5a53c984f4a5adc79",
+     "version": "2.76.1",
+     "file": "DisplayXRSetup-2.76.1.exe",
+     "size": 50821536,
+     "sha256": "f1de5c4cda3621970cc46f7194bf3a9e7879f7cef2d28a483127c7d3649cce15",
      "urls": [
-      "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.76.0/DisplayXRSetup-2.76.0.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-runtime/releases/assets/868047669"
+      "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.76.1/DisplayXRSetup-2.76.1.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-runtime/releases/assets/871635598"
      ],
      "signature": {
       "kind": "authenticode",
