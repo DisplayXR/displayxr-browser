@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "serial": 1797071301,
- "generated": "2026-12-12T10:28:21Z",
- "expires": "2027-01-11T10:28:21Z",
+ "serial": 1797080504,
+ "generated": "2026-12-12T13:01:44Z",
+ "expires": "2027-01-11T13:01:44Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "f9df141d060caf9c2a24860d663dd37fe6d88e29"
+  "versions_json_sha": "47dbc404203efe78df94b3f7fe3b06369182e198"
  },
  "signers": {
   "windows": [
@@ -808,19 +808,19 @@
    ]
   },
   "browser": {
-   "recommended": "1.14.4",
+   "recommended": "1.14.5",
    "requires": {
     "runtime": ">=2.62.0"
    },
    "windows": {
-    "version": "1.14.4",
-    "file": "DisplayXR-Browser-Setup-1.14.4.exe",
-    "size": 222681904,
-    "sha256": "559ded045a22dc46063a18e573acf4b59ed57557bb44119f021f19503bd01338",
+    "version": "1.14.5",
+    "file": "DisplayXR-Browser-Setup-1.14.5.exe",
+    "size": 222681864,
+    "sha256": "e5599792fa9659a5d10febd9006c3383be2397be1fe79b18093d0bc43064cf60",
     "signer": "Leia, Inc.",
     "urls": [
-     "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.14.4/DisplayXR-Browser-Setup-1.14.4.exe",
-     "https://api.github.com/repos/DisplayXR/displayxr-browser/releases/assets/863512805"
+     "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.14.5/DisplayXR-Browser-Setup-1.14.5.exe",
+     "https://api.github.com/repos/DisplayXR/displayxr-browser/releases/assets/870130067"
     ],
     "args": [
      "/S"
