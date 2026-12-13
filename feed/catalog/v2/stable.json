@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1797114638,
- "generated": "2026-12-12T22:30:38Z",
- "expires": "2027-01-11T22:30:38Z",
+ "serial": 1797146610,
+ "generated": "2026-12-13T07:23:30Z",
+ "expires": "2027-01-12T07:23:30Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "b0f2c4cab22bfcb01aa1c259372d28ae34f2a44f"
+  "versions_json_sha": "3a27d7e36cafe957a38b67f4be1ae940c6b7c160"
  },
  "publishers": {
   "displayxr": {
@@ -134,7 +134,9 @@
        }
       }
      },
-     "terms_url": "https://leiainc.sharepoint.com/sites/Demo_Windows/_layouts/15/download.aspx?share=IQCGbOX2n55HRrUS5fxVGST2ASFjFPK0IO7xwg6mEdswN_0"
+     "terms_url": "https://leiainc.sharepoint.com/sites/Demo_Windows/_layouts/15/download.aspx?share=IQCGbOX2n55HRrUS5fxVGST2ASFjFPK0IO7xwg6mEdswN_0",
+     "terms_sha256": "517e150e1f7dc45b7046ad716d89f75b3298ea0c39583d8ba7c2fbc6fa0f6f9e",
+     "terms_size": 8524
     }
    ],
    "assets": {
@@ -1152,7 +1154,9 @@
        }
       }
      },
-     "terms_url": "https://github.com/LeiaInc/NeurD-Runtime/releases/download/v0.5.2-rc6/EULA.txt"
+     "terms_url": "https://github.com/LeiaInc/NeurD-Runtime/releases/download/v0.5.2-rc6/EULA.txt",
+     "terms_sha256": "4991591c510850cd416a52d14430d0c9b884e8989dbad1f160db5cd106a3ae44",
+     "terms_size": 5494
     }
    ],
    "assets": {
