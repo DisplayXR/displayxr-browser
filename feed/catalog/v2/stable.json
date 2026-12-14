@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1797242581,
- "generated": "2026-12-14T10:03:01Z",
- "expires": "2027-01-13T10:03:01Z",
+ "serial": 1797242843,
+ "generated": "2026-12-14T10:07:23Z",
+ "expires": "2027-01-13T10:07:23Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "b86302bea18aa3864874c292b735dec1b8d82b56"
+  "versions_json_sha": "bcc6937b0fa5636bbf01c715f34fc0c31c95350a"
  },
  "publishers": {
   "displayxr": {
@@ -108,12 +108,13 @@
      "info_url": "https://github.com/LeiaInc/LeiaSR-Runtime",
      "asset": {
       "windows-x64": {
-       "version": "1.39.0",
-       "file": "LeiaSR-Runtime-1.39.0-rc4-QA-win64.exe",
-       "size": 271181496,
-       "sha256": "14197c98c02d812ef210d80dd0a1b6e983c4ed12c17f197dbf5cff403534a78f",
+       "version": "1.39.1",
+       "file": "LeiaSR-Runtime-1.39.1-rc2-QA-win64.exe",
+       "size": 271270712,
+       "sha256": "d7171dd1d609b13a001ce1f5f313a29038a2de1a7c5f144f7e5807342c07d404",
        "urls": [
-        "https://leiainc.sharepoint.com/sites/Demo_Windows/_layouts/15/download.aspx?share=IQAwRjY2EZCJSIDpC5VJCl-eAR5pu-5tbyFakpOqHFhHPoM"
+        "https://github.com/LeiaInc/LeiaSR-Runtime/releases/download/v1.39.1-rc2-QA/LeiaSR-Runtime-1.39.1-rc2-QA-win64.exe",
+        "https://api.github.com/repos/LeiaInc/LeiaSR-Runtime/releases/assets/864278717"
        ],
        "signature": {
         "kind": "authenticode",
@@ -134,7 +135,7 @@
        }
       }
      },
-     "terms_url": "https://leiainc.sharepoint.com/sites/Demo_Windows/_layouts/15/download.aspx?share=IQCGbOX2n55HRrUS5fxVGST2ASFjFPK0IO7xwg6mEdswN_0",
+     "terms_url": "https://github.com/LeiaInc/LeiaSR-Runtime/releases/download/v1.39.1-rc2-QA/LeiaSR-Runtime-EULA.txt",
      "terms_sha256": "517e150e1f7dc45b7046ad716d89f75b3298ea0c39583d8ba7c2fbc6fa0f6f9e",
      "terms_size": 8524
     }
