@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1797248339,
- "generated": "2026-12-14T11:38:59Z",
- "expires": "2027-01-13T11:38:59Z",
+ "serial": 1797248420,
+ "generated": "2026-12-14T11:40:20Z",
+ "expires": "2027-01-13T11:40:20Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "5c2fadc13344aa2513cbb31d0a920ef937ef101e"
+  "versions_json_sha": "3ff2cde5a9e229c31e8fb1fae10fcfd2f63e027f"
  },
  "publishers": {
   "displayxr": {
@@ -1663,6 +1663,51 @@
       "args": [
        "/S"
       ]
+     }
+    }
+   }
+  },
+  {
+   "id": "dxr-play",
+   "aliases": [
+    "play"
+   ],
+   "class": "app",
+   "name": "DXR Play",
+   "summary": "Shows the games on this PC in 3D on a DisplayXR display.",
+   "publisher": "displayxr",
+   "version": "0.1.3",
+   "requires": [
+    {
+     "kind": "runtime",
+     "version": ">=2.70.6"
+    }
+   ],
+   "assets": {
+    "windows-x64": {
+     "version": "0.1.3",
+     "file": "DXRPlaySetup-0.1.3.exe",
+     "size": 38539136,
+     "sha256": "6e97d04fca7bb845007a086528b0e0469acffc3ff681dae7e5e3543d01dfd5ad",
+     "urls": [
+      "https://github.com/DisplayXR/displayxr-play/releases/download/v0.1.3/DXRPlaySetup-0.1.3.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-play/releases/assets/879319000"
+     ],
+     "signature": {
+      "kind": "authenticode",
+      "signer": "Leia, Inc."
+     },
+     "installer": {
+      "kind": "exe",
+      "args": [
+       "/S"
+      ],
+      "scope": "machine",
+      "elevation": "required"
+     },
+     "installed": {
+      "kind": "registry_sz",
+      "path": "HKLM\\Software\\DisplayXR\\Play\\Version"
      }
     }
    }
