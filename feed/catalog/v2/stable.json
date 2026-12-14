@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1797244073,
- "generated": "2026-12-14T10:27:53Z",
- "expires": "2027-01-13T10:27:53Z",
+ "serial": 1797244154,
+ "generated": "2026-12-14T10:29:14Z",
+ "expires": "2027-01-13T10:29:14Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "92718dd3ccb63510f1772eac448d115794be0589"
+  "versions_json_sha": "cfd6267ae9d053f0b5c21eecc6090ed3b449e85c"
  },
  "publishers": {
   "displayxr": {
@@ -34,7 +34,7 @@
    "class": "runtime",
    "name": "DisplayXR Runtime",
    "publisher": "displayxr",
-   "version": "2.76.3",
+   "version": "2.76.4",
    "assets": {
     "windows-x64": {
      "version": "2.76.3",
