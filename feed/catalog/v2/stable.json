@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1797241219,
- "generated": "2026-12-14T09:40:19Z",
- "expires": "2027-01-13T09:40:19Z",
+ "serial": 1797241308,
+ "generated": "2026-12-14T09:41:48Z",
+ "expires": "2027-01-13T09:41:48Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "a26308283fbc4f86ce94656e80d0f29f7cef0bb3"
+  "versions_json_sha": "b86302bea18aa3864874c292b735dec1b8d82b56"
  },
  "publishers": {
   "displayxr": {
@@ -982,7 +982,7 @@
    "class": "app",
    "name": "DXR Browser",
    "publisher": "displayxr",
-   "version": "1.14.5",
+   "version": "1.14.6",
    "requires": [
     {
      "kind": "runtime",
@@ -991,13 +991,13 @@
    ],
    "assets": {
     "windows-x64": {
-     "version": "1.14.5",
-     "file": "DisplayXR-Browser-Setup-1.14.5.exe",
-     "size": 222681864,
-     "sha256": "e5599792fa9659a5d10febd9006c3383be2397be1fe79b18093d0bc43064cf60",
+     "version": "1.14.6",
+     "file": "DisplayXR-Browser-Setup-1.14.6.exe",
+     "size": 222695200,
+     "sha256": "dd80bd1814408c5dd682d23441d797abb52c15cce349812a3f1061fe6ddd8179",
      "urls": [
-      "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.14.5/DisplayXR-Browser-Setup-1.14.5.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-browser/releases/assets/870130067"
+      "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.14.6/DisplayXR-Browser-Setup-1.14.6.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-browser/releases/assets/878899012"
      ],
      "signature": {
       "kind": "authenticode",
@@ -1129,12 +1129,12 @@
      "asset": {
       "windows-x64": {
        "version": "0.5.2",
-       "file": "NeurD-Runtime-0.5.2-v0.5.2-rc6-QA+228.afbeab2-leia-win64.exe",
-       "size": 279648848,
-       "sha256": "8ce27b481a1b1e03cc0b316f63eda6ef88b1267c0e8c9cc8e03ca5088740db5d",
+       "file": "NeurD-Runtime-0.5.2-v0.5.2-rc8-QA+231.d5393ea-leia-win64.exe",
+       "size": 279635968,
+       "sha256": "cb83c8e0fb166a42268a077be3d68f34f6b4d15f650b0dccf6c7681d868a7c53",
        "urls": [
-        "https://github.com/LeiaInc/NeurD-Runtime/releases/download/v0.5.2-rc6/NeurD-Runtime-0.5.2-v0.5.2-rc6-QA%2B228.afbeab2-leia-win64.exe",
-        "https://api.github.com/repos/LeiaInc/NeurD-Runtime/releases/assets/866672382"
+        "https://github.com/LeiaInc/NeurD-Runtime/releases/download/v0.5.2-rc8/NeurD-Runtime-0.5.2-v0.5.2-rc8-QA%2B231.d5393ea-leia-win64.exe",
+        "https://api.github.com/repos/LeiaInc/NeurD-Runtime/releases/assets/878899533"
        ],
        "signature": {
         "kind": "authenticode",
@@ -1154,7 +1154,7 @@
        }
       }
      },
-     "terms_url": "https://github.com/LeiaInc/NeurD-Runtime/releases/download/v0.5.2-rc6/EULA.txt",
+     "terms_url": "https://github.com/LeiaInc/NeurD-Runtime/releases/download/v0.5.2-rc8/EULA.txt",
      "terms_sha256": "4991591c510850cd416a52d14430d0c9b884e8989dbad1f160db5cd106a3ae44",
      "terms_size": 5494
     }
