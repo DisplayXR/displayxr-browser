@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1797240197,
- "generated": "2026-12-14T09:23:17Z",
- "expires": "2027-01-13T09:23:17Z",
+ "serial": 1797240280,
+ "generated": "2026-12-14T09:24:40Z",
+ "expires": "2027-01-13T09:24:40Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "9bbca7ed13d96d8e6ca8f03025593d28f8fc0712"
+  "versions_json_sha": "667b6b568c9392d601e1e10462e1ccf7623018b2"
  },
  "publishers": {
   "displayxr": {
@@ -1411,7 +1411,7 @@
    "name": "DXR Splat Viewer",
    "summary": "Demo app: views 3D Gaussian splat scenes.",
    "publisher": "displayxr",
-   "version": "1.32.0",
+   "version": "1.32.1",
    "requires": [
     {
      "kind": "runtime",
@@ -1420,13 +1420,13 @@
    ],
    "assets": {
     "windows-x64": {
-     "version": "1.32.0",
-     "file": "DisplayXRGaussianSplatSetup-1.32.0.exe",
+     "version": "1.32.1",
+     "file": "DisplayXRGaussianSplatSetup-1.32.1.exe",
      "size": 80489136,
-     "sha256": "3445230359c774eba6528fa764566645c17aa5b35639ad05ae58c918d229aef1",
+     "sha256": "552ea91440303cc7cb055cd0b9d8a76f54b3885e603c64bb23045dc99d1d5b3b",
      "urls": [
-      "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.32.0/DisplayXRGaussianSplatSetup-1.32.0.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-demo-gaussiansplat/releases/assets/878705034"
+      "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.32.1/DisplayXRGaussianSplatSetup-1.32.1.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-demo-gaussiansplat/releases/assets/878837380"
      ],
      "signature": {
       "kind": "authenticode",
