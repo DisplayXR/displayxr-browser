@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1797240595,
- "generated": "2026-12-14T09:29:55Z",
- "expires": "2027-01-13T09:29:55Z",
+ "serial": 1797241139,
+ "generated": "2026-12-14T09:38:59Z",
+ "expires": "2027-01-13T09:38:59Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "667b6b568c9392d601e1e10462e1ccf7623018b2"
+  "versions_json_sha": "a26308283fbc4f86ce94656e80d0f29f7cef0bb3"
  },
  "publishers": {
   "displayxr": {
@@ -1214,7 +1214,17 @@
        "path": "C:\\Program Files\\Ultraleap\\LeapSDK\\lib\\x64\\LeapC.dll"
       }
      ],
-     "info_url": "https://www.ultraleap.com/downloads/"
+     "info_url": "https://www.ultraleap.com/downloads/",
+     "vendor_setup": {
+      "id": "ultraleap-tracking",
+      "after": "Connect the camera once while this PC is online.",
+      "windows-x64": {
+       "version": "6.2.0",
+       "url": "https://s3.eu-west-1.amazonaws.com/downloads.ultraleap.com/software/tracking-software/6.2.0/tracking-software-windows-6.2.0.exe",
+       "size": 629594088,
+       "sha256": "e219438dc5031af3dc75e115f277c4e6e33475bad21fee1e90a278e77f5fadf1"
+      }
+     }
     }
    ],
    "assets": {
