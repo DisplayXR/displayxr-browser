@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "serial": 1797238222,
- "generated": "2026-12-14T08:50:22Z",
- "expires": "2027-01-13T08:50:22Z",
+ "serial": 1797239212,
+ "generated": "2026-12-14T09:06:52Z",
+ "expires": "2027-01-13T09:06:52Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "d2d6bb42c708b4b912e8456cc900cfa89220ed9e"
+  "versions_json_sha": "dcdb0911421b1c90b7af3555d1223388907b84e1"
  },
  "signers": {
   "windows": [
