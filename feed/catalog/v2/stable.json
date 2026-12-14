@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1797243191,
- "generated": "2026-12-14T10:13:11Z",
- "expires": "2027-01-13T10:13:11Z",
+ "serial": 1797243281,
+ "generated": "2026-12-14T10:14:41Z",
+ "expires": "2027-01-13T10:14:41Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "bcc6937b0fa5636bbf01c715f34fc0c31c95350a"
+  "versions_json_sha": "92718dd3ccb63510f1772eac448d115794be0589"
  },
  "publishers": {
   "displayxr": {
@@ -1474,7 +1474,7 @@
    "name": "DXR Model Viewer",
    "summary": "Demo app: views glTF 3D models.",
    "publisher": "displayxr",
-   "version": "0.45.0",
+   "version": "0.45.1",
    "requires": [
     {
      "kind": "runtime",
@@ -1483,13 +1483,13 @@
    ],
    "assets": {
     "windows-x64": {
-     "version": "0.45.0",
-     "file": "DisplayXRModelViewerSetup-0.45.0.exe",
-     "size": 58097744,
-     "sha256": "b858f0bd238a9d8d7e795638a57d7fbf414364c4f668707cdb50188cec4e0865",
+     "version": "0.45.1",
+     "file": "DisplayXRModelViewerSetup-0.45.1.exe",
+     "size": 58098976,
+     "sha256": "25fb2a3435dd5d38030b8afc5742de7e6b90e0b49adaf89f2642d125d8e95641",
      "urls": [
-      "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.45.0/DisplayXRModelViewerSetup-0.45.0.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-demo-modelviewer/releases/assets/878794424"
+      "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.45.1/DisplayXRModelViewerSetup-0.45.1.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-demo-modelviewer/releases/assets/879038602"
      ],
      "signature": {
       "kind": "authenticode",
