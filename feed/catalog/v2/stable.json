@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1797373133,
- "generated": "2026-12-15T22:18:53Z",
- "expires": "2027-01-14T22:18:53Z",
+ "serial": 1797373321,
+ "generated": "2026-12-15T22:22:01Z",
+ "expires": "2027-01-14T22:22:01Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "d5151dd82ac85d5de8d6585dc6df69d22adba1e2"
+  "versions_json_sha": "9db435821a7c2c28c4a2ca25d73188b807acf82e"
  },
  "publishers": {
   "displayxr": {
@@ -1676,7 +1676,7 @@
    "name": "DXR Play",
    "summary": "Shows the games on this PC in 3D on a DisplayXR display.",
    "publisher": "displayxr",
-   "version": "0.1.3",
+   "version": "0.1.4",
    "requires": [
     {
      "kind": "runtime",
@@ -1685,13 +1685,13 @@
    ],
    "assets": {
     "windows-x64": {
-     "version": "0.1.3",
-     "file": "DXRPlaySetup-0.1.3.exe",
-     "size": 38539136,
-     "sha256": "6e97d04fca7bb845007a086528b0e0469acffc3ff681dae7e5e3543d01dfd5ad",
+     "version": "0.1.4",
+     "file": "DXRPlaySetup-0.1.4.exe",
+     "size": 45480056,
+     "sha256": "8e0e1403d0d936770941fbff92b42db4b918794839ad1203ecd5d37dbded3988",
      "urls": [
-      "https://github.com/DisplayXR/displayxr-play/releases/download/v0.1.3/DXRPlaySetup-0.1.3.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-play/releases/assets/879319000"
+      "https://github.com/DisplayXR/displayxr-play/releases/download/v0.1.4/DXRPlaySetup-0.1.4.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-play/releases/assets/887409860"
      ],
      "signature": {
       "kind": "authenticode",
