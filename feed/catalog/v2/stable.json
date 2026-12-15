@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "serial": 1797337817,
- "generated": "2026-12-15T12:30:17Z",
- "expires": "2027-01-14T12:30:17Z",
+ "serial": 1797338863,
+ "generated": "2026-12-15T12:47:43Z",
+ "expires": "2027-01-14T12:47:43Z",
  "channel": "stable",
  "source": {
   "versions_json_sha": "c8a905aa254e74c5ebd3a7b2832faa6b07b818a5"
