@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1797381215,
- "generated": "2026-12-16T00:33:35Z",
- "expires": "2027-01-15T00:33:35Z",
+ "serial": 1797398183,
+ "generated": "2026-12-16T05:16:23Z",
+ "expires": "2027-01-15T05:16:23Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "9db435821a7c2c28c4a2ca25d73188b807acf82e"
+  "versions_json_sha": "a4b6a6d93efa8210bb2f7943feb74c715b08cff4"
  },
  "publishers": {
   "displayxr": {
@@ -74,7 +74,7 @@
    "registered_id": "leia-sr",
    "name": "DXR Leia SR Plug-in",
    "publisher": "displayxr",
-   "version": "2.31.6",
+   "version": "2.31.7",
    "requires": [
     {
      "kind": "runtime",
