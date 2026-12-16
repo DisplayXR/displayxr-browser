@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "serial": 1797398183,
- "generated": "2026-12-16T05:16:23Z",
- "expires": "2027-01-15T05:16:23Z",
+ "serial": 1797399191,
+ "generated": "2026-12-16T05:33:11Z",
+ "expires": "2027-01-15T05:33:11Z",
  "channel": "stable",
  "source": {
   "versions_json_sha": "a4b6a6d93efa8210bb2f7943feb74c715b08cff4"
@@ -142,13 +142,13 @@
    ],
    "assets": {
     "windows-x64": {
-     "version": "2.31.6",
-     "file": "DisplayXRLeiaSRSetup-2.31.6.exe",
-     "size": 1010424,
-     "sha256": "0faca3c709078b96dbee0d9bd3d999bb7a4d5e76eb0217b9fafa78e47ea9a93d",
+     "version": "2.31.7",
+     "file": "DisplayXRLeiaSRSetup-2.31.7.exe",
+     "size": 1010448,
+     "sha256": "2b7af7194171e7a988e3bd486e62d98406d6a3209f1c7d96466f91f2d6f82990",
      "urls": [
-      "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.6/DisplayXRLeiaSRSetup-2.31.6.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-leia-plugin/releases/assets/874186196"
+      "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.7/DisplayXRLeiaSRSetup-2.31.7.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-leia-plugin/releases/assets/888823447"
      ],
      "signature": {
       "kind": "authenticode",
