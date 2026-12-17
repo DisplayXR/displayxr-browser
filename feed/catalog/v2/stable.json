@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "serial": 1797547884,
- "generated": "2026-12-17T22:51:24Z",
- "expires": "2027-01-16T22:51:24Z",
+ "serial": 1797548477,
+ "generated": "2026-12-17T23:01:17Z",
+ "expires": "2027-01-16T23:01:17Z",
  "channel": "stable",
  "source": {
   "versions_json_sha": "24d7facbf7ea7ecb0aa33f89d02776493a2d6cf1"
@@ -1634,7 +1634,42 @@
      "kind": "runtime",
      "version": ">=1.9.1"
     }
-   ]
+   ],
+   "assets": {
+    "windows-x64": {
+     "version": "0.15.3",
+     "file": "DisplayXRAvatarSetup-0.15.3.exe",
+     "size": 8856344,
+     "sha256": "622d8d9a18a6ec26321b9382181016d352cb00dbacb3272b1405c041d974089a",
+     "urls": [
+      "https://github.com/DisplayXR/displayxr-demo-avatar/releases/download/v0.15.3/DisplayXRAvatarSetup-0.15.3.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-demo-avatar/releases/assets/898244489"
+     ],
+     "signature": {
+      "kind": "authenticode",
+      "signer": "Leia, Inc."
+     },
+     "installer": {
+      "kind": "exe",
+      "args": [
+       "/S"
+      ],
+      "scope": "machine",
+      "elevation": "required"
+     },
+     "installed": {
+      "kind": "registry_sz",
+      "path": "HKLM\\Software\\DisplayXR\\Demos\\Avatar\\Version"
+     },
+     "uninstall": {
+      "kind": "registry_command",
+      "path": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\DisplayXRAvatar\\UninstallString",
+      "args": [
+       "/S"
+      ]
+     }
+    }
+   }
   },
   {
    "id": "earthview",
