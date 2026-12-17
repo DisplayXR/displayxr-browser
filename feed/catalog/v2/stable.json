@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1797547486,
- "generated": "2026-12-17T22:44:46Z",
- "expires": "2027-01-16T22:44:46Z",
+ "serial": 1797547884,
+ "generated": "2026-12-17T22:51:24Z",
+ "expires": "2027-01-16T22:51:24Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "f1454ba4c8848ad2a828f5210c0e6b1b9459db93"
+  "versions_json_sha": "24d7facbf7ea7ecb0aa33f89d02776493a2d6cf1"
  },
  "publishers": {
   "displayxr": {
@@ -1628,48 +1628,13 @@
    "name": "DXR Avatar",
    "summary": "Demo app: a see-through 3D avatar over the live screen.",
    "publisher": "displayxr",
-   "version": "0.15.2",
+   "version": "0.15.3",
    "requires": [
     {
      "kind": "runtime",
      "version": ">=1.9.1"
     }
-   ],
-   "assets": {
-    "windows-x64": {
-     "version": "0.15.2",
-     "file": "DisplayXRAvatarSetup-0.15.2.exe",
-     "size": 8855960,
-     "sha256": "1dd692f0285899d7eaca9c7eb511a91d9cce0ac36bee50ab87179e1784e31787",
-     "urls": [
-      "https://github.com/DisplayXR/displayxr-demo-avatar/releases/download/v0.15.2/DisplayXRAvatarSetup-0.15.2.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-demo-avatar/releases/assets/839679237"
-     ],
-     "signature": {
-      "kind": "authenticode",
-      "signer": "Leia, Inc."
-     },
-     "installer": {
-      "kind": "exe",
-      "args": [
-       "/S"
-      ],
-      "scope": "machine",
-      "elevation": "required"
-     },
-     "installed": {
-      "kind": "registry_sz",
-      "path": "HKLM\\Software\\DisplayXR\\Demos\\Avatar\\Version"
-     },
-     "uninstall": {
-      "kind": "registry_command",
-      "path": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\DisplayXRAvatar\\UninstallString",
-      "args": [
-       "/S"
-      ]
-     }
-    }
-   }
+   ]
   },
   {
    "id": "earthview",
