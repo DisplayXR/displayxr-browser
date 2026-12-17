@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1797467566,
- "generated": "2026-12-17T00:32:46Z",
- "expires": "2027-01-16T00:32:46Z",
+ "serial": 1797489046,
+ "generated": "2026-12-17T06:30:46Z",
+ "expires": "2027-01-16T06:30:46Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "b561d16a4ace44ada2b539c733af1e3a01b36acb"
+  "versions_json_sha": "a4fff82b1d5f70dd44f0a9445cfd82ccd0cbbe62"
  },
  "publishers": {
   "displayxr": {
@@ -1716,6 +1716,58 @@
      "uninstall": {
       "kind": "registry_command",
       "path": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\DisplayXREarthView\\UninstallString",
+      "args": [
+       "/S"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "id": "marble",
+   "aliases": [
+    "marble_demo"
+   ],
+   "class": "app",
+   "name": "DXR Marble",
+   "summary": "Demo app: a marble maze that you tilt with the mouse or a gamepad.",
+   "publisher": "displayxr",
+   "version": "0.2.0",
+   "requires": [
+    {
+     "kind": "runtime",
+     "version": ">=2.70.7"
+    }
+   ],
+   "assets": {
+    "windows-x64": {
+     "version": "0.2.0",
+     "file": "DisplayXRMarbleSetup-0.2.0.exe",
+     "size": 21177088,
+     "sha256": "605fd3566721872787510043347c7ef0569f5d73f01ea1231549ce3d8ebcf7d6",
+     "urls": [
+      "https://github.com/DisplayXR/displayxr-demo-marble/releases/download/v0.2.0/DisplayXRMarbleSetup-0.2.0.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-demo-marble/releases/assets/892741109"
+     ],
+     "signature": {
+      "kind": "authenticode",
+      "signer": "Leia, Inc."
+     },
+     "installer": {
+      "kind": "exe",
+      "args": [
+       "/S"
+      ],
+      "scope": "machine",
+      "elevation": "required"
+     },
+     "installed": {
+      "kind": "registry_sz",
+      "path": "HKLM\\Software\\DisplayXR\\Demos\\Marble\\Version"
+     },
+     "uninstall": {
+      "kind": "registry_command",
+      "path": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\DisplayXRMarble\\UninstallString",
       "args": [
        "/S"
       ]
