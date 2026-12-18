@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1797555824,
- "generated": "2026-12-18T01:03:44Z",
- "expires": "2027-01-17T01:03:44Z",
+ "serial": 1797557425,
+ "generated": "2026-12-18T01:30:25Z",
+ "expires": "2027-01-17T01:30:25Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "24d7facbf7ea7ecb0aa33f89d02776493a2d6cf1"
+  "versions_json_sha": "8527fa260f2131e3c1dc332598f8b38fbc9f9637"
  },
  "publishers": {
   "displayxr": {
@@ -1036,35 +1036,7 @@
    "name": "DXR Open Conversion",
    "summary": "2D-to-3D conversion with open models. Needs no vendor software.",
    "publisher": "displayxr",
-   "version": "0.3.1",
-   "assets": {
-    "windows-x64": {
-     "version": "0.3.1",
-     "file": "DisplayXROpenConversionSetup-0.3.1.exe",
-     "size": 51220728,
-     "sha256": "e6e67440d3d166a13b29361803b08e9240d5af090b5f506e0a365bd4727943b1",
-     "urls": [
-      "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/v0.3.1/DisplayXROpenConversionSetup-0.3.1.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-conversion-open/releases/assets/825113997"
-     ],
-     "signature": {
-      "kind": "authenticode",
-      "signer": "Leia, Inc."
-     },
-     "installer": {
-      "kind": "exe",
-      "args": [
-       "/S"
-      ],
-      "scope": "machine",
-      "elevation": "required"
-     },
-     "installed": {
-      "kind": "registry_sz",
-      "path": "HKLM\\Software\\DisplayXR\\Plugins\\OpenConversion\\Version"
-     }
-    }
-   },
+   "version": "0.4.0",
    "recommended": true
   },
   {
