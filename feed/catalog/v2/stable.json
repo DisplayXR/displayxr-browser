@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "serial": 1797631813,
- "generated": "2026-12-18T22:10:13Z",
- "expires": "2027-01-17T22:10:13Z",
+ "serial": 1797632089,
+ "generated": "2026-12-18T22:14:49Z",
+ "expires": "2027-01-17T22:14:49Z",
  "channel": "stable",
  "source": {
   "versions_json_sha": "efc6d4a3333852baff5df8dd15dd5f8ed9f38115"
@@ -906,21 +906,6 @@
      "prod": 14400,
      "confidence": "high",
      "note": "RTK_SRLIGHT"
-    },
-    {
-     "kind": "usb",
-     "vid": 1240,
-     "pid": 60240,
-     "confidence": "high",
-     "note": "SR display FPC (04D8:EB50)"
-    },
-    {
-     "kind": "usb",
-     "vid": 13643,
-     "pid_min": 256,
-     "pid_max": 511,
-     "confidence": "high",
-     "note": "SR display FPC (354B:01xx)"
     },
     {
      "kind": "registry_dword_min",
