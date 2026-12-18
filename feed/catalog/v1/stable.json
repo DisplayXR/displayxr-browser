@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "serial": 1797591711,
- "generated": "2026-12-18T11:01:51Z",
- "expires": "2027-01-17T11:01:51Z",
+ "serial": 1797592640,
+ "generated": "2026-12-18T11:17:20Z",
+ "expires": "2027-01-17T11:17:20Z",
  "channel": "stable",
  "source": {
   "versions_json_sha": "5583c06f04bdd777e1862446f5c194a5ae87bf3e"
@@ -16,14 +16,14 @@
   "runtime": {
    "recommended": "2.76.7",
    "windows": {
-    "version": "2.76.6",
-    "file": "DisplayXRSetup-2.76.6.exe",
-    "size": 50919936,
-    "sha256": "d9ba9fec9ab2ec4227186b021f6807f5750cc9ba3af73b328faf061c59cd1c80",
+    "version": "2.76.7",
+    "file": "DisplayXRSetup-2.76.7.exe",
+    "size": 50928696,
+    "sha256": "d8128fc5f08fd86ebbaf1ae1dd34dd3f01f7b7b5794e817c98ae4bed924372fa",
     "signer": "Leia, Inc.",
     "urls": [
-     "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.76.6/DisplayXRSetup-2.76.6.exe",
-     "https://api.github.com/repos/DisplayXR/displayxr-runtime/releases/assets/897605899"
+     "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.76.7/DisplayXRSetup-2.76.7.exe",
+     "https://api.github.com/repos/DisplayXR/displayxr-runtime/releases/assets/900733209"
     ],
     "args": [
      "/S",
