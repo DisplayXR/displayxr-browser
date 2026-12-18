@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "serial": 1797565805,
- "generated": "2026-12-18T03:50:05Z",
- "expires": "2027-01-17T03:50:05Z",
+ "serial": 1797574482,
+ "generated": "2026-12-18T06:14:42Z",
+ "expires": "2027-01-17T06:14:42Z",
  "channel": "stable",
  "source": {
   "versions_json_sha": "8527fa260f2131e3c1dc332598f8b38fbc9f9637"
@@ -108,13 +108,13 @@
      "info_url": "https://github.com/LeiaInc/LeiaSR-Runtime",
      "asset": {
       "windows-x64": {
-       "version": "1.39.1",
-       "file": "LeiaSR-Runtime-1.39.1-rc2-QA-win64.exe",
-       "size": 271270712,
-       "sha256": "d7171dd1d609b13a001ce1f5f313a29038a2de1a7c5f144f7e5807342c07d404",
+       "version": "1.39.2",
+       "file": "LeiaSR-Runtime-1.39.2-win64.exe",
+       "size": 170489216,
+       "sha256": "840d2c3a5103fdbdac5e7865c738893ad7f516a041d582729215640756024b25",
        "urls": [
-        "https://github.com/LeiaInc/LeiaSR-Runtime/releases/download/v1.39.1-rc2-QA/LeiaSR-Runtime-1.39.1-rc2-QA-win64.exe",
-        "https://api.github.com/repos/LeiaInc/LeiaSR-Runtime/releases/assets/864278717"
+        "https://github.com/LeiaInc/LeiaSR-Runtime/releases/download/v1.39.2/LeiaSR-Runtime-1.39.2-win64.exe",
+        "https://api.github.com/repos/LeiaInc/LeiaSR-Runtime/releases/assets/898213353"
        ],
        "signature": {
         "kind": "authenticode",
@@ -135,7 +135,7 @@
        }
       }
      },
-     "terms_url": "https://github.com/LeiaInc/LeiaSR-Runtime/releases/download/v1.39.1-rc2-QA/LeiaSR-Runtime-EULA.txt",
+     "terms_url": "https://github.com/LeiaInc/LeiaSR-Runtime/releases/download/v1.39.2/LeiaSR-Runtime-EULA.txt",
      "terms_sha256": "517e150e1f7dc45b7046ad716d89f75b3298ea0c39583d8ba7c2fbc6fa0f6f9e",
      "terms_size": 8524
     }
