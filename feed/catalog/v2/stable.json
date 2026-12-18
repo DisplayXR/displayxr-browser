@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1797577016,
- "generated": "2026-12-18T06:56:56Z",
- "expires": "2027-01-17T06:56:56Z",
+ "serial": 1797577458,
+ "generated": "2026-12-18T07:04:18Z",
+ "expires": "2027-01-17T07:04:18Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "61d69d510387282ead44d203bf1731ba4463b7a7"
+  "versions_json_sha": "1698e69d076e19c885cd5edf8b358606391ca8ab"
  },
  "publishers": {
   "displayxr": {
@@ -42,6 +42,7 @@
      "size": 50919936,
      "sha256": "d9ba9fec9ab2ec4227186b021f6807f5750cc9ba3af73b328faf061c59cd1c80",
      "urls": [
+      "https://dl.displayxr.org/gh/DisplayXR/displayxr-runtime/v2.76.6/DisplayXRSetup-2.76.6.exe",
       "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.76.6/DisplayXRSetup-2.76.6.exe",
       "https://api.github.com/repos/DisplayXR/displayxr-runtime/releases/assets/897605899"
      ],
@@ -148,6 +149,7 @@
      "size": 1010424,
      "sha256": "edeafd5390f1eb3b8a6a614d85bfe4b5333ee5ee6d3152f6af9179957b8dcbed",
      "urls": [
+      "https://dl.displayxr.org/gh/DisplayXR/displayxr-leia-plugin/v2.31.8/DisplayXRLeiaSRSetup-2.31.8.exe",
       "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.8/DisplayXRLeiaSRSetup-2.31.8.exe",
       "https://api.github.com/repos/DisplayXR/displayxr-leia-plugin/releases/assets/897500509"
      ],
@@ -940,6 +942,7 @@
        "size": 372560,
        "sha256": "cf924d004ccbeaa5a8efef5c121586c42f24f64aa598031d9900baa995ffe1e1",
        "urls": [
+        "https://dl.displayxr.org/gh/DisplayXR/displayxr-leia-plugin/probe-v1.0.0/leiasr-probe-win64.exe",
         "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/probe-v1.0.0/leiasr-probe-win64.exe",
         "https://api.github.com/repos/DisplayXR/displayxr-leia-plugin/releases/assets/863423725"
        ],
@@ -998,6 +1001,7 @@
      "size": 226607248,
      "sha256": "fa81f1b071e07860e2423aed3ffa7ca73c6172a6732736733174fac6932f4121",
      "urls": [
+      "https://dl.displayxr.org/gh/DisplayXR/displayxr-browser/v1.15.0/DisplayXR-Browser-Setup-1.15.0.exe",
       "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.0/DisplayXR-Browser-Setup-1.15.0.exe",
       "https://api.github.com/repos/DisplayXR/displayxr-browser/releases/assets/897760460"
      ],
@@ -1045,6 +1049,7 @@
      "size": 51222032,
      "sha256": "0876353f491aae95b5117ce578f14d2cedfef03e70f0cedd877245b019ccc937",
      "urls": [
+      "https://dl.displayxr.org/gh/DisplayXR/displayxr-conversion-open/v0.4.0/DisplayXROpenConversionSetup-0.4.0.exe",
       "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/v0.4.0/DisplayXROpenConversionSetup-0.4.0.exe",
       "https://api.github.com/repos/DisplayXR/displayxr-conversion-open/releases/assets/898792288"
      ],
@@ -1225,6 +1230,7 @@
      "size": 662416,
      "sha256": "5f277c20ddd119e56f84debd92f494e049ef653e8395fad43c531d383db5ff8e",
      "urls": [
+      "https://dl.displayxr.org/gh/DisplayXR/displayxr-leia-conversion/v0.4.0/DisplayXRLeiaConversionSetup-0.4.0.exe",
       "https://github.com/DisplayXR/displayxr-leia-conversion/releases/download/v0.4.0/DisplayXRLeiaConversionSetup-0.4.0.exe",
       "https://api.github.com/repos/DisplayXR/displayxr-leia-conversion/releases/assets/853254530"
      ],
@@ -1293,6 +1299,7 @@
      "size": 513464,
      "sha256": "89c340ab514b98ad0877d8612d1c7ae9f4476472e4a38690927891036b34b8cf",
      "urls": [
+      "https://dl.displayxr.org/gh/DisplayXR/displayxr-ultraleap/v0.2.3/DisplayXRUltraleapSetup-0.2.3.0.exe",
       "https://github.com/DisplayXR/displayxr-ultraleap/releases/download/v0.2.3/DisplayXRUltraleapSetup-0.2.3.0.exe",
       "https://api.github.com/repos/DisplayXR/displayxr-ultraleap/releases/assets/876650578"
      ],
@@ -1363,6 +1370,7 @@
      "size": 19673384,
      "sha256": "17339ce38ed14fab4b72efb9fd43aa5b5dad5d787bfacedfea8b09a95c5c1aeb",
      "urls": [
+      "https://dl.displayxr.org/gh/DisplayXR/displayxr-shell-releases/v2.5.1/DisplayXRShellSetup-2.5.1.exe",
       "https://github.com/DisplayXR/displayxr-shell-releases/releases/download/v2.5.1/DisplayXRShellSetup-2.5.1.exe",
       "https://api.github.com/repos/DisplayXR/displayxr-shell-releases/releases/assets/858969535"
      ],
@@ -1410,6 +1418,7 @@
      "size": 245528656,
      "sha256": "64f5b49ee988620f304ac338971bc274504673bac823457910f482a3873a00d0",
      "urls": [
+      "https://dl.displayxr.org/gh/DisplayXR/displayxr-conversion-open/model-builder-v1.2.0/DisplayXRModelBuilderSetup-1.2.0.exe",
       "https://github.com/DisplayXR/displayxr-conversion-open/releases/download/model-builder-v1.2.0/DisplayXRModelBuilderSetup-1.2.0.exe",
       "https://api.github.com/repos/DisplayXR/displayxr-conversion-open/releases/assets/831367250"
      ],
@@ -1494,6 +1503,7 @@
      "size": 80489136,
      "sha256": "552ea91440303cc7cb055cd0b9d8a76f54b3885e603c64bb23045dc99d1d5b3b",
      "urls": [
+      "https://dl.displayxr.org/gh/DisplayXR/displayxr-demo-gaussiansplat/v1.32.1/DisplayXRGaussianSplatSetup-1.32.1.exe",
       "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.32.1/DisplayXRGaussianSplatSetup-1.32.1.exe",
       "https://api.github.com/repos/DisplayXR/displayxr-demo-gaussiansplat/releases/assets/878837380"
      ],
@@ -1546,6 +1556,7 @@
      "size": 58098976,
      "sha256": "cf0390b4f7a24d80e3a96e8b77bc07200707a9a67fe78472dcbdd1d36149d2e7",
      "urls": [
+      "https://dl.displayxr.org/gh/DisplayXR/displayxr-demo-modelviewer/v0.45.2/DisplayXRModelViewerSetup-0.45.2.exe",
       "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.45.2/DisplayXRModelViewerSetup-0.45.2.exe",
       "https://api.github.com/repos/DisplayXR/displayxr-demo-modelviewer/releases/assets/882499804"
      ],
@@ -1592,6 +1603,7 @@
      "size": 8653768,
      "sha256": "3db9e73b46491679e444d9452d2d84c19db1a9c88e36149f6ffcfed71b75e6a6",
      "urls": [
+      "https://dl.displayxr.org/gh/DisplayXR/displayxr-demo-mediaplayer/v1.27.1/DisplayXRMediaPlayerSetup-1.27.1.exe",
       "https://github.com/DisplayXR/displayxr-demo-mediaplayer/releases/download/v1.27.1/DisplayXRMediaPlayerSetup-1.27.1.exe",
       "https://api.github.com/repos/DisplayXR/displayxr-demo-mediaplayer/releases/assets/839638562"
      ],
@@ -1644,6 +1656,7 @@
      "size": 8856344,
      "sha256": "622d8d9a18a6ec26321b9382181016d352cb00dbacb3272b1405c041d974089a",
      "urls": [
+      "https://dl.displayxr.org/gh/DisplayXR/displayxr-demo-avatar/v0.15.3/DisplayXRAvatarSetup-0.15.3.exe",
       "https://github.com/DisplayXR/displayxr-demo-avatar/releases/download/v0.15.3/DisplayXRAvatarSetup-0.15.3.exe",
       "https://api.github.com/repos/DisplayXR/displayxr-demo-avatar/releases/assets/898244489"
      ],
@@ -1696,6 +1709,7 @@
      "size": 31938336,
      "sha256": "3952a236f62f127eccbff357e9acae12d8b600f0b6ced7e492fff24fbbf161c6",
      "urls": [
+      "https://dl.displayxr.org/gh/DisplayXR/displayxr-demo-earthview/v0.12.4/DisplayXREarthViewSetup-0.12.4.exe",
       "https://github.com/DisplayXR/displayxr-demo-earthview/releases/download/v0.12.4/DisplayXREarthViewSetup-0.12.4.exe",
       "https://api.github.com/repos/DisplayXR/displayxr-demo-earthview/releases/assets/839688545"
      ],
@@ -1748,6 +1762,7 @@
      "size": 21177088,
      "sha256": "605fd3566721872787510043347c7ef0569f5d73f01ea1231549ce3d8ebcf7d6",
      "urls": [
+      "https://dl.displayxr.org/gh/DisplayXR/displayxr-demo-marble/v0.2.0/DisplayXRMarbleSetup-0.2.0.exe",
       "https://github.com/DisplayXR/displayxr-demo-marble/releases/download/v0.2.0/DisplayXRMarbleSetup-0.2.0.exe",
       "https://api.github.com/repos/DisplayXR/displayxr-demo-marble/releases/assets/892741109"
      ],
@@ -1800,6 +1815,7 @@
      "size": 45480056,
      "sha256": "8e0e1403d0d936770941fbff92b42db4b918794839ad1203ecd5d37dbded3988",
      "urls": [
+      "https://dl.displayxr.org/gh/DisplayXR/displayxr-play/v0.1.4/DXRPlaySetup-0.1.4.exe",
       "https://github.com/DisplayXR/displayxr-play/releases/download/v0.1.4/DXRPlaySetup-0.1.4.exe",
       "https://api.github.com/repos/DisplayXR/displayxr-play/releases/assets/887409860"
      ],
