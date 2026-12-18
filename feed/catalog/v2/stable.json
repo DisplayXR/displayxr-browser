@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "serial": 1797592715,
- "generated": "2026-12-18T11:18:35Z",
- "expires": "2027-01-17T11:18:35Z",
+ "serial": 1797593626,
+ "generated": "2026-12-18T11:33:46Z",
+ "expires": "2027-01-17T11:33:46Z",
  "channel": "stable",
  "source": {
   "versions_json_sha": "5583c06f04bdd777e1862446f5c194a5ae87bf3e"
@@ -42,6 +42,7 @@
      "size": 50928696,
      "sha256": "d8128fc5f08fd86ebbaf1ae1dd34dd3f01f7b7b5794e817c98ae4bed924372fa",
      "urls": [
+      "https://dl.displayxr.org/gh/DisplayXR/displayxr-runtime/v2.76.7/DisplayXRSetup-2.76.7.exe",
       "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.76.7/DisplayXRSetup-2.76.7.exe",
       "https://api.github.com/repos/DisplayXR/displayxr-runtime/releases/assets/900733209"
      ],
