@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1797633150,
- "generated": "2026-12-18T22:32:30Z",
- "expires": "2027-01-17T22:32:30Z",
+ "serial": 1797680467,
+ "generated": "2026-12-19T11:41:07Z",
+ "expires": "2027-01-18T11:41:07Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "efc6d4a3333852baff5df8dd15dd5f8ed9f38115"
+  "versions_json_sha": "f5e0aaf9b36ed9fecc8f8de66a00feaa0272dc53"
  },
  "publishers": {
   "displayxr": {
@@ -1748,7 +1748,7 @@
    "name": "DXR Marble",
    "summary": "Demo app: a marble maze that you tilt with the mouse or a gamepad.",
    "publisher": "displayxr",
-   "version": "0.2.0",
+   "version": "0.2.1",
    "requires": [
     {
      "kind": "runtime",
@@ -1757,14 +1757,13 @@
    ],
    "assets": {
     "windows-x64": {
-     "version": "0.2.0",
-     "file": "DisplayXRMarbleSetup-0.2.0.exe",
-     "size": 21177088,
-     "sha256": "605fd3566721872787510043347c7ef0569f5d73f01ea1231549ce3d8ebcf7d6",
+     "version": "0.2.1",
+     "file": "DisplayXRMarbleSetup-0.2.1.exe",
+     "size": 21214336,
+     "sha256": "792e42809b03967f868d6e2eae2f706d408647b609081a2d67d128936cbd738e",
      "urls": [
-      "https://dl.displayxr.org/gh/DisplayXR/displayxr-demo-marble/v0.2.0/DisplayXRMarbleSetup-0.2.0.exe",
-      "https://github.com/DisplayXR/displayxr-demo-marble/releases/download/v0.2.0/DisplayXRMarbleSetup-0.2.0.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-demo-marble/releases/assets/892741109"
+      "https://github.com/DisplayXR/displayxr-demo-marble/releases/download/v0.2.1/DisplayXRMarbleSetup-0.2.1.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-demo-marble/releases/assets/905732360"
      ],
      "signature": {
       "kind": "authenticode",
