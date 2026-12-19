@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "serial": 1797682097,
- "generated": "2026-12-19T12:08:17Z",
- "expires": "2027-01-18T12:08:17Z",
+ "serial": 1797682327,
+ "generated": "2026-12-19T12:12:07Z",
+ "expires": "2027-01-18T12:12:07Z",
  "channel": "stable",
  "source": {
   "versions_json_sha": "3a4f25bb0de0ed46cf63d206e990a786cfa2176d"
@@ -1299,6 +1299,7 @@
      "size": 515040,
      "sha256": "039353c3aa0d1653645dad0fc9a5506f276b613ad3bebc64579a430f44a2ed24",
      "urls": [
+      "https://dl.displayxr.org/gh/DisplayXR/displayxr-ultraleap/v0.2.4/DisplayXRUltraleapSetup-0.2.4.0.exe",
       "https://github.com/DisplayXR/displayxr-ultraleap/releases/download/v0.2.4/DisplayXRUltraleapSetup-0.2.4.0.exe",
       "https://api.github.com/repos/DisplayXR/displayxr-ultraleap/releases/assets/905807805"
      ],
