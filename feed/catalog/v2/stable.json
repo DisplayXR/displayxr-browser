@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "serial": 1797728470,
- "generated": "2026-12-20T01:01:10Z",
- "expires": "2027-01-19T01:01:10Z",
+ "serial": 1797729488,
+ "generated": "2026-12-20T01:18:08Z",
+ "expires": "2027-01-19T01:18:08Z",
  "channel": "stable",
  "source": {
   "versions_json_sha": "db4421eea874a71ec4192af848aae5a69743b005"
@@ -1762,6 +1762,7 @@
      "size": 21214328,
      "sha256": "86c14de3e9c117232c047c860d227b1a33d58b3c1fa643230978f17ddb5f8c25",
      "urls": [
+      "https://dl.displayxr.org/gh/DisplayXR/displayxr-demo-marble/v0.3.0/DisplayXRMarbleSetup-0.3.0.exe",
       "https://github.com/DisplayXR/displayxr-demo-marble/releases/download/v0.3.0/DisplayXRMarbleSetup-0.3.0.exe",
       "https://api.github.com/repos/DisplayXR/displayxr-demo-marble/releases/assets/908390477"
      ],
