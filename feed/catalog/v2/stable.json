@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1797689366,
- "generated": "2026-12-19T14:09:26Z",
- "expires": "2027-01-18T14:09:26Z",
+ "serial": 1797727463,
+ "generated": "2026-12-20T00:44:23Z",
+ "expires": "2027-01-19T00:44:23Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "3a4f25bb0de0ed46cf63d206e990a786cfa2176d"
+  "versions_json_sha": "db4421eea874a71ec4192af848aae5a69743b005"
  },
  "publishers": {
   "displayxr": {
@@ -1748,49 +1748,13 @@
    "name": "DXR Marble",
    "summary": "Demo app: a marble maze that you tilt with the mouse or a gamepad.",
    "publisher": "displayxr",
-   "version": "0.2.1",
+   "version": "0.3.0",
    "requires": [
     {
      "kind": "runtime",
      "version": ">=2.70.7"
     }
-   ],
-   "assets": {
-    "windows-x64": {
-     "version": "0.2.1",
-     "file": "DisplayXRMarbleSetup-0.2.1.exe",
-     "size": 21214336,
-     "sha256": "792e42809b03967f868d6e2eae2f706d408647b609081a2d67d128936cbd738e",
-     "urls": [
-      "https://dl.displayxr.org/gh/DisplayXR/displayxr-demo-marble/v0.2.1/DisplayXRMarbleSetup-0.2.1.exe",
-      "https://github.com/DisplayXR/displayxr-demo-marble/releases/download/v0.2.1/DisplayXRMarbleSetup-0.2.1.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-demo-marble/releases/assets/905732360"
-     ],
-     "signature": {
-      "kind": "authenticode",
-      "signer": "Leia, Inc."
-     },
-     "installer": {
-      "kind": "exe",
-      "args": [
-       "/S"
-      ],
-      "scope": "machine",
-      "elevation": "required"
-     },
-     "installed": {
-      "kind": "registry_sz",
-      "path": "HKLM\\Software\\DisplayXR\\Demos\\Marble\\Version"
-     },
-     "uninstall": {
-      "kind": "registry_command",
-      "path": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\DisplayXRMarble\\UninstallString",
-      "args": [
-       "/S"
-      ]
-     }
-    }
-   }
+   ]
   },
   {
    "id": "dxr-play",
