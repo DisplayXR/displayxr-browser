@@ -5,8 +5,8 @@
     "version": "1.15.1",
     "chromium": "160.0.8195.45",
     "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.1/DisplayXR-Browser-Setup-1.15.1.exe",
-    "sha256": "7d8599704917a0df7544bb65edbed2a31233c6b8fc0e8ee617e1633739b37e87",
-    "size": 226652920,
+    "sha256": "552f2fd25c938324ac925a0d7b387e9f1b04dfffeb7f0980df4b24e199437967",
+    "size": 226652928,
     "released": "2026-12-18T21:26:20Z",
     "security": false
   },
@@ -17,8 +17,8 @@
       "version": "1.15.1",
       "chromium": "160.0.8195.45",
       "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.1/DisplayXR-Browser-Setup-1.15.1.exe",
-      "sha256": "7d8599704917a0df7544bb65edbed2a31233c6b8fc0e8ee617e1633739b37e87",
-      "size": 226652920,
+      "sha256": "552f2fd25c938324ac925a0d7b387e9f1b04dfffeb7f0980df4b24e199437967",
+      "size": 226652928,
       "published": "2026-12-18T21:26:20Z",
       "security": false,
       "rollout": 100,
@@ -57,15 +57,15 @@
       }
     },
     "macos": {
-      "version": "1.15.0",
+      "version": "1.15.1",
       "chromium": "160.0.8195.45",
-      "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.0/DisplayXR-Browser-1.15.0-mac-arm64.dmg",
-      "sha256": "44838754c9011e2fe6d1f6f7879211902e8bf82cafa85ea6facc4d52e23fa72b",
-      "size": 232020078,
-      "published": "2026-12-17T20:47:03Z",
+      "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.1/DisplayXR-Browser-1.15.1-mac-arm64.dmg",
+      "sha256": "ecdd3ba7e18aed1810eddc171b709046fa380e2aabf73e4fd451b0d636403e3b",
+      "size": 232032097,
+      "published": "2026-12-18T21:26:20Z",
       "security": false,
       "rollout": 100,
-      "notes": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.15.0",
+      "notes": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.15.1",
       "min_runtime": "2.53.0"
     }
   }
