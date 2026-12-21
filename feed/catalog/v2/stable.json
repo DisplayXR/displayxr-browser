@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "serial": 1797865358,
- "generated": "2026-12-21T15:02:38Z",
- "expires": "2027-01-20T15:02:38Z",
+ "serial": 1797866395,
+ "generated": "2026-12-21T15:19:55Z",
+ "expires": "2027-01-20T15:19:55Z",
  "channel": "stable",
  "source": {
   "versions_json_sha": "02eb65fef8f9a1713ac0cb5baf978ae9d0f242a4"
@@ -1352,6 +1352,7 @@
      "size": 17356824,
      "sha256": "57e1bdc6e0f61d7f3978bc4c2a5140dca1fac0e006d441a6f2f13318c5a1a6cb",
      "urls": [
+      "https://dl.displayxr.org/gh/DisplayXR/displayxr-tracking-open/v0.2.0/DisplayXROpenTrackingSetup-0.2.0.exe",
       "https://github.com/DisplayXR/displayxr-tracking-open/releases/download/v0.2.0/DisplayXROpenTrackingSetup-0.2.0.exe",
       "https://api.github.com/repos/DisplayXR/displayxr-tracking-open/releases/assets/916392756"
      ],
