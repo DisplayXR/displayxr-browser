@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1797867092,
- "generated": "2026-12-21T15:31:32Z",
- "expires": "2027-01-20T15:31:32Z",
+ "serial": 1797893309,
+ "generated": "2026-12-21T22:48:29Z",
+ "expires": "2027-01-20T22:48:29Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "02eb65fef8f9a1713ac0cb5baf978ae9d0f242a4"
+  "versions_json_sha": "629181c4c670f9ad3061dee870faf0b8ecb027e6"
  },
  "publishers": {
   "displayxr": {
@@ -1571,49 +1571,13 @@
    "name": "DXR Model Viewer",
    "summary": "Demo app: views glTF 3D models.",
    "publisher": "displayxr",
-   "version": "0.45.2",
+   "version": "0.46.0",
    "requires": [
     {
      "kind": "runtime",
      "version": ">=1.3.0"
     }
-   ],
-   "assets": {
-    "windows-x64": {
-     "version": "0.45.2",
-     "file": "DisplayXRModelViewerSetup-0.45.2.exe",
-     "size": 58098976,
-     "sha256": "cf0390b4f7a24d80e3a96e8b77bc07200707a9a67fe78472dcbdd1d36149d2e7",
-     "urls": [
-      "https://dl.displayxr.org/gh/DisplayXR/displayxr-demo-modelviewer/v0.45.2/DisplayXRModelViewerSetup-0.45.2.exe",
-      "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.45.2/DisplayXRModelViewerSetup-0.45.2.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-demo-modelviewer/releases/assets/882499804"
-     ],
-     "signature": {
-      "kind": "authenticode",
-      "signer": "Leia, Inc."
-     },
-     "installer": {
-      "kind": "exe",
-      "args": [
-       "/S"
-      ],
-      "scope": "machine",
-      "elevation": "required"
-     },
-     "installed": {
-      "kind": "registry_sz",
-      "path": "HKLM\\Software\\DisplayXR\\Demos\\ModelViewer\\Version"
-     },
-     "uninstall": {
-      "kind": "registry_command",
-      "path": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\DisplayXRModelViewer\\UninstallString",
-      "args": [
-       "/S"
-      ]
-     }
-    }
-   }
+   ]
   },
   {
    "id": "media-player",
