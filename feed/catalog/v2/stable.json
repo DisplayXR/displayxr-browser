@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "serial": 1797851948,
- "generated": "2026-12-21T11:19:08Z",
- "expires": "2027-01-20T11:19:08Z",
+ "serial": 1797865358,
+ "generated": "2026-12-21T15:02:38Z",
+ "expires": "2027-01-20T15:02:38Z",
  "channel": "stable",
  "source": {
   "versions_json_sha": "02eb65fef8f9a1713ac0cb5baf978ae9d0f242a4"
@@ -1344,7 +1344,35 @@
      "kind": "runtime",
      "version": ">=2.58.0"
     }
-   ]
+   ],
+   "assets": {
+    "windows-x64": {
+     "version": "0.2.0",
+     "file": "DisplayXROpenTrackingSetup-0.2.0.exe",
+     "size": 17356824,
+     "sha256": "57e1bdc6e0f61d7f3978bc4c2a5140dca1fac0e006d441a6f2f13318c5a1a6cb",
+     "urls": [
+      "https://github.com/DisplayXR/displayxr-tracking-open/releases/download/v0.2.0/DisplayXROpenTrackingSetup-0.2.0.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-tracking-open/releases/assets/916392756"
+     ],
+     "signature": {
+      "kind": "authenticode",
+      "signer": "Leia, Inc."
+     },
+     "installer": {
+      "kind": "exe",
+      "args": [
+       "/S"
+      ],
+      "scope": "machine",
+      "elevation": "required"
+     },
+     "installed": {
+      "kind": "registry_sz",
+      "path": "HKLM\\Software\\DisplayXR\\Plugins\\OpenTracking\\Version"
+     }
+    }
+   }
   },
   {
    "id": "displayxr-shell",
