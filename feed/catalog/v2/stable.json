@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "serial": 1798144486,
- "generated": "2026-12-24T20:34:46Z",
- "expires": "2027-01-23T20:34:46Z",
+ "serial": 1798145503,
+ "generated": "2026-12-24T20:51:43Z",
+ "expires": "2027-01-23T20:51:43Z",
  "channel": "stable",
  "source": {
   "versions_json_sha": "6e6abbad5c783417501124e69b4d8e75006af8f6"
@@ -1577,7 +1577,42 @@
      "kind": "runtime",
      "version": ">=1.3.0"
     }
-   ]
+   ],
+   "assets": {
+    "windows-x64": {
+     "version": "0.47.0",
+     "file": "DisplayXRModelViewerSetup-0.47.0.exe",
+     "size": 70228480,
+     "sha256": "23e8817f5dce6eb34b8a108ad8491e6b824532e575b3f0c7194883d22434635f",
+     "urls": [
+      "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.47.0/DisplayXRModelViewerSetup-0.47.0.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-demo-modelviewer/releases/assets/936675567"
+     ],
+     "signature": {
+      "kind": "authenticode",
+      "signer": "Leia, Inc."
+     },
+     "installer": {
+      "kind": "exe",
+      "args": [
+       "/S"
+      ],
+      "scope": "machine",
+      "elevation": "required"
+     },
+     "installed": {
+      "kind": "registry_sz",
+      "path": "HKLM\\Software\\DisplayXR\\Demos\\ModelViewer\\Version"
+     },
+     "uninstall": {
+      "kind": "registry_command",
+      "path": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\DisplayXRModelViewer\\UninstallString",
+      "args": [
+       "/S"
+      ]
+     }
+    }
+   }
   },
   {
    "id": "media-player",
