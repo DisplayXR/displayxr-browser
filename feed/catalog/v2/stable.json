@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "serial": 1798163690,
- "generated": "2026-12-25T01:54:50Z",
- "expires": "2027-01-24T01:54:50Z",
+ "serial": 1798164718,
+ "generated": "2026-12-25T02:11:58Z",
+ "expires": "2027-01-24T02:11:58Z",
  "channel": "stable",
  "source": {
   "versions_json_sha": "c0a4aca1a4a3f74496d652509b35eaaa158d72b8"
@@ -1222,7 +1222,35 @@
      "terms_sha256": "4991591c510850cd416a52d14430d0c9b884e8989dbad1f160db5cd106a3ae44",
      "terms_size": 5494
     }
-   ]
+   ],
+   "assets": {
+    "windows-x64": {
+     "version": "0.4.1",
+     "file": "DisplayXRLeiaConversionSetup-0.4.1.exe",
+     "size": 662768,
+     "sha256": "f459d21d62ba60eae5141459b39a1e8f6aea78405d3a22bea22ab8fb5b360b08",
+     "urls": [
+      "https://github.com/DisplayXR/displayxr-leia-conversion/releases/download/v0.4.1/DisplayXRLeiaConversionSetup-0.4.1.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-leia-conversion/releases/assets/937949499"
+     ],
+     "signature": {
+      "kind": "authenticode",
+      "signer": "Leia, Inc."
+     },
+     "installer": {
+      "kind": "exe",
+      "args": [
+       "/S"
+      ],
+      "scope": "machine",
+      "elevation": "required"
+     },
+     "installed": {
+      "kind": "registry_sz",
+      "path": "HKLM\\Software\\DisplayXR\\Plugins\\LeiaConversion\\Version"
+     }
+    }
+   }
   },
   {
    "id": "ultraleap",
