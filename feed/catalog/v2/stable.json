@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1798274115,
- "generated": "2026-12-26T08:35:15Z",
- "expires": "2027-01-25T08:35:15Z",
+ "serial": 1798274715,
+ "generated": "2026-12-26T08:45:15Z",
+ "expires": "2027-01-25T08:45:15Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "7bd9c7bbef6e0e9fed98a9e8e4e0d8656c36ca59"
+  "versions_json_sha": "ae926ef28afa352dd5261d40b078b2373aa1220d"
  },
  "publishers": {
   "displayxr": {
@@ -37,14 +37,13 @@
    "version": "2.78.0",
    "assets": {
     "windows-x64": {
-     "version": "2.77.1",
-     "file": "DisplayXRSetup-2.77.1.exe",
-     "size": 50959968,
-     "sha256": "04f1c6f58eb5943adf936dc6d287681ffa705112e577859cdeb99f702bf6d4b7",
+     "version": "2.78.0",
+     "file": "DisplayXRSetup-2.78.0.exe",
+     "size": 51006504,
+     "sha256": "4a6aaeaedcbd2e05c1a4954a082bb60ddd2b2a143effb0146e6fc8d8a520bc58",
      "urls": [
-      "https://dl.displayxr.org/gh/DisplayXR/displayxr-runtime/v2.77.1/DisplayXRSetup-2.77.1.exe",
-      "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.77.1/DisplayXRSetup-2.77.1.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-runtime/releases/assets/926690990"
+      "https://github.com/DisplayXR/displayxr-runtime/releases/download/v2.78.0/DisplayXRSetup-2.78.0.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-runtime/releases/assets/945391189"
      ],
      "signature": {
       "kind": "authenticode",
@@ -1571,7 +1570,7 @@
    "name": "DXR Model Viewer",
    "summary": "Demo app: views glTF 3D models.",
    "publisher": "displayxr",
-   "version": "0.48.0",
+   "version": "0.47.0",
    "requires": [
     {
      "kind": "runtime",
@@ -1580,13 +1579,14 @@
    ],
    "assets": {
     "windows-x64": {
-     "version": "0.48.0",
-     "file": "DisplayXRModelViewerSetup-0.48.0.exe",
-     "size": 115421296,
-     "sha256": "a4ed5de35ea8c563850cf65d514c9ef436c61294c88657e86ba78cf6c0ef2182",
+     "version": "0.47.0",
+     "file": "DisplayXRModelViewerSetup-0.47.0.exe",
+     "size": 70228480,
+     "sha256": "23e8817f5dce6eb34b8a108ad8491e6b824532e575b3f0c7194883d22434635f",
      "urls": [
-      "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.48.0/DisplayXRModelViewerSetup-0.48.0.exe",
-      "https://api.github.com/repos/DisplayXR/displayxr-demo-modelviewer/releases/assets/945288387"
+      "https://dl.displayxr.org/gh/DisplayXR/displayxr-demo-modelviewer/v0.47.0/DisplayXRModelViewerSetup-0.47.0.exe",
+      "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.47.0/DisplayXRModelViewerSetup-0.47.0.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-demo-modelviewer/releases/assets/936675567"
      ],
      "signature": {
       "kind": "authenticode",
