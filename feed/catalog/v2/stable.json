@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "serial": 1798285589,
- "generated": "2026-12-26T11:46:29Z",
- "expires": "2027-01-25T11:46:29Z",
+ "serial": 1798286594,
+ "generated": "2026-12-26T12:03:14Z",
+ "expires": "2027-01-25T12:03:14Z",
  "channel": "stable",
  "source": {
   "versions_json_sha": "5c5f71c9505c21412e97c478e2afea12031ee246"
@@ -1524,7 +1524,42 @@
      "kind": "runtime",
      "version": ">=1.3.0"
     }
-   ]
+   ],
+   "assets": {
+    "windows-x64": {
+     "version": "1.32.2",
+     "file": "DisplayXRGaussianSplatSetup-1.32.2.exe",
+     "size": 80489448,
+     "sha256": "4e6f91c14fa7119e2ffe99119a26b16ca58699e4987c0c898803dbddbe735e09",
+     "urls": [
+      "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.32.2/DisplayXRGaussianSplatSetup-1.32.2.exe",
+      "https://api.github.com/repos/DisplayXR/displayxr-demo-gaussiansplat/releases/assets/946175228"
+     ],
+     "signature": {
+      "kind": "authenticode",
+      "signer": "Leia, Inc."
+     },
+     "installer": {
+      "kind": "exe",
+      "args": [
+       "/S"
+      ],
+      "scope": "machine",
+      "elevation": "required"
+     },
+     "installed": {
+      "kind": "registry_sz",
+      "path": "HKLM\\Software\\DisplayXR\\Demos\\GaussianSplat\\Version"
+     },
+     "uninstall": {
+      "kind": "registry_command",
+      "path": "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\DisplayXRGaussianSplat\\UninstallString",
+      "args": [
+       "/S"
+      ]
+     }
+    }
+   }
   },
   {
    "id": "model-viewer",
