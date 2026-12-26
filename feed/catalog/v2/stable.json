@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "serial": 1798283636,
- "generated": "2026-12-26T11:13:56Z",
- "expires": "2027-01-25T11:13:56Z",
+ "serial": 1798284630,
+ "generated": "2026-12-26T11:30:30Z",
+ "expires": "2027-01-25T11:30:30Z",
  "channel": "stable",
  "source": {
   "versions_json_sha": "65abbfa1acab4714b37f80a665e7e32a7f42fb9b"
@@ -1585,6 +1585,7 @@
      "size": 115422120,
      "sha256": "1f845f51e5bc4343de0978297fa3b41ab3d3781f2745694ce314319c52c8577c",
      "urls": [
+      "https://dl.displayxr.org/gh/DisplayXR/displayxr-demo-modelviewer/v0.48.1/DisplayXRModelViewerSetup-0.48.1.exe",
       "https://github.com/DisplayXR/displayxr-demo-modelviewer/releases/download/v0.48.1/DisplayXRModelViewerSetup-0.48.1.exe",
       "https://api.github.com/repos/DisplayXR/displayxr-demo-modelviewer/releases/assets/945978146"
      ],
