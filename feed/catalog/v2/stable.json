@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "serial": 1798351491,
- "generated": "2026-12-27T06:04:51Z",
- "expires": "2027-01-26T06:04:51Z",
+ "serial": 1798352108,
+ "generated": "2026-12-27T06:15:08Z",
+ "expires": "2027-01-26T06:15:08Z",
  "channel": "stable",
  "source": {
   "versions_json_sha": "8443a4f44237b9dfbe3cbf15dd14761da0822069"
@@ -1532,6 +1532,7 @@
      "size": 80489440,
      "sha256": "d6f02dab27ff896f49b7ca8e985c16620837b8641962abaa46301005c40b5f4a",
      "urls": [
+      "https://dl.displayxr.org/gh/DisplayXR/displayxr-demo-gaussiansplat/v1.32.3/DisplayXRGaussianSplatSetup-1.32.3.exe",
       "https://github.com/DisplayXR/displayxr-demo-gaussiansplat/releases/download/v1.32.3/DisplayXRGaussianSplatSetup-1.32.3.exe",
       "https://api.github.com/repos/DisplayXR/displayxr-demo-gaussiansplat/releases/assets/950624538"
      ],
