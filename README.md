@@ -39,8 +39,11 @@ as a normal browser.
    - **Windows:** `DisplayXR-Browser-Setup-*.exe`. The installer checks the runtime version and tells
      you if it is too old.
    - **Android:** `DisplayXR-Browser-*-android-arm64.apk`.
-   - **Linux (Ubuntu, x64):** `sudo apt install ./displayxr-browser_*_amd64.deb`. It needs
-     `displayxr-runtime` installed; the minimum version is in each release's notes. A newer `.deb`
+   - **Linux (Ubuntu, x64):** `sudo apt install ./displayxr-browser_*_amd64.deb`. Install
+     `displayxr-runtime` first: without it, or with one that is too old, apt refuses the browser and
+     does not say where to get it. Download the runtime `.deb` from the
+     [latest runtime release](https://github.com/DisplayXR/displayxr-runtime/releases/latest); you can
+     install both files with one `sudo apt install ./… ./…` command. A newer `.deb`
      upgrades in place; there is no apt repository.
 3. Open the [live samples](https://displayxr.github.io/displayxr-web/), which are also the browser's
    start page.
