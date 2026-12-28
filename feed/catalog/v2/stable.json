@@ -1,11 +1,11 @@
 {
  "schema": 2,
- "serial": 1798491445,
- "generated": "2026-12-28T20:57:25Z",
- "expires": "2027-01-27T20:57:25Z",
+ "serial": 1798492429,
+ "generated": "2026-12-28T21:13:49Z",
+ "expires": "2027-01-27T21:13:49Z",
  "channel": "stable",
  "source": {
-  "versions_json_sha": "c08542866226513466377a8237f64a3a6520ff05"
+  "versions_json_sha": "89f49fd66cac21c794a79ca60ec1ffc01d8a0e69"
  },
  "publishers": {
   "displayxr": {
@@ -149,6 +149,7 @@
      "size": 1010696,
      "sha256": "f5d5b11a056216fc3fb2b46e59502d949d6fcb27a8771708fbf4ce3269c58676",
      "urls": [
+      "https://dl.displayxr.org/gh/DisplayXR/displayxr-leia-plugin/v2.31.10/DisplayXRLeiaSRSetup-2.31.10.exe",
       "https://github.com/DisplayXR/displayxr-leia-plugin/releases/download/v2.31.10/DisplayXRLeiaSRSetup-2.31.10.exe",
       "https://api.github.com/repos/DisplayXR/displayxr-leia-plugin/releases/assets/960800724"
      ],
