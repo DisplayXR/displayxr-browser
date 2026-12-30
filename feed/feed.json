@@ -2,39 +2,39 @@
   "schema": 1,
   "channel": "stable",
   "latest": {
-    "version": "1.15.3",
+    "version": "1.15.4",
     "chromium": "160.0.8195.45",
-    "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.3/DisplayXR-Browser-Setup-1.15.3.exe",
-    "sha256": "fe8c48d55ada6586e321020ad029624f8fe257b900dada2a5752714cd9a42764",
-    "size": 226677480,
-    "released": "2026-12-27T06:17:40Z",
+    "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.4/DisplayXR-Browser-Setup-1.15.4.exe",
+    "sha256": "2f2ae70b85655e4a3f884d73b79a2746d15513564b8549baa9f43bb878364d8c",
+    "size": 226687248,
+    "released": "2026-12-30T05:16:56Z",
     "security": false
   },
   "minimum": "0.0.0",
   "rollout": 100,
   "platforms": {
     "windows": {
-      "version": "1.15.3",
+      "version": "1.15.4",
       "chromium": "160.0.8195.45",
-      "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.3/DisplayXR-Browser-Setup-1.15.3.exe",
-      "sha256": "fe8c48d55ada6586e321020ad029624f8fe257b900dada2a5752714cd9a42764",
-      "size": 226677480,
-      "published": "2026-12-27T06:17:40Z",
+      "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.4/DisplayXR-Browser-Setup-1.15.4.exe",
+      "sha256": "2f2ae70b85655e4a3f884d73b79a2746d15513564b8549baa9f43bb878364d8c",
+      "size": 226687248,
+      "published": "2026-12-30T05:16:56Z",
       "security": false,
       "rollout": 100,
-      "notes": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.15.3",
+      "notes": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.15.4",
       "min_runtime": "2.62.0"
     },
     "android": {
-      "version": "1.15.3",
+      "version": "1.15.4",
       "chromium": "160.0.8195.45",
-      "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.3/DisplayXR-Browser-1.15.3-android-arm64.apk",
-      "sha256": "682e3b92f0c45b42b1d2380150b30b01d60389a41b5b507e7b3dae77e270edc1",
+      "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.4/DisplayXR-Browser-1.15.4-android-arm64.apk",
+      "sha256": "0a17b4ab300a54b84f967d94d3da6522c1fdcd03df5a52c60745d753fde5d94a",
       "size": 357433954,
-      "published": "2026-12-27T06:17:40Z",
+      "published": "2026-12-30T05:16:56Z",
       "security": false,
       "rollout": 100,
-      "notes": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.15.3",
+      "notes": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.15.4",
       "min_runtime": "2.62.0"
     },
     "linux": {
@@ -57,15 +57,15 @@
       }
     },
     "macos": {
-      "version": "1.15.3",
+      "version": "1.15.4",
       "chromium": "160.0.8195.45",
-      "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.3/DisplayXR-Browser-1.15.3-mac-arm64.dmg",
-      "sha256": "fb82536b98ba89c06c45d0c2639c9fb89ea259a20ed5c6f8329e40f14cef99d3",
-      "size": 232031742,
-      "published": "2026-12-27T06:17:40Z",
+      "url": "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.4/DisplayXR-Browser-1.15.4-mac-arm64.dmg",
+      "sha256": "b4785f4b3dfcaf28818ce34f4e42dad455f7a1c69acd164bf095f41d279cec67",
+      "size": 232061431,
+      "published": "2026-12-30T05:16:56Z",
       "security": false,
       "rollout": 100,
-      "notes": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.15.3",
+      "notes": "https://github.com/DisplayXR/displayxr-browser/releases/tag/v1.15.4",
       "min_runtime": "2.53.0"
     }
   }
