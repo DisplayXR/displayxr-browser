@@ -1,8 +1,8 @@
 {
  "schema": 2,
- "serial": 1798832378,
- "generated": "2027-01-01T19:39:38Z",
- "expires": "2027-01-31T19:39:38Z",
+ "serial": 1798833434,
+ "generated": "2027-01-01T19:57:14Z",
+ "expires": "2027-01-31T19:57:14Z",
  "channel": "stable",
  "source": {
   "versions_json_sha": "ff8fc85d3139599a2bbb133b8a86b9464e971328"
@@ -1001,6 +1001,7 @@
      "size": 226726416,
      "sha256": "4f8533e41f04154dde8db5a18168c6e77647fd7c1af2a4c61b73d0ca401b0aba",
      "urls": [
+      "https://dl.displayxr.org/gh/DisplayXR/displayxr-browser/v1.15.6/DisplayXR-Browser-Setup-1.15.6.exe",
       "https://github.com/DisplayXR/displayxr-browser/releases/download/v1.15.6/DisplayXR-Browser-Setup-1.15.6.exe",
       "https://api.github.com/repos/DisplayXR/displayxr-browser/releases/assets/985524160"
      ],
